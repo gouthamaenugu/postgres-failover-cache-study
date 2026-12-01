@@ -1,6 +1,6 @@
 # Publish the engineering deep dive
 
-Start with the [publication-ready Markdown](engineering-deep-dive-blog-publish.md). It uses GitHub URLs for evidence and repository-relative PNGs for the three figures. For an external editor, replace the image targets with the hosted URLs below or upload the PNGs and use the editor's image links.
+For DEV Community, Hashnode, and Substack, start with the [publication-ready Markdown](engineering-deep-dive-blog-publish.md). It uses GitHub URLs for evidence and repository-relative PNGs for the three figures. For Medium, use the [Medium-ready edition](medium-article.md).
 
 ## DEV Community
 
@@ -28,7 +28,15 @@ saveAsDraft: true
 ---
 ```
 
-## Medium and Substack
+## Medium
+
+Use the [Medium-ready edition](medium-article.md). It has zero pipe tables, full raw PNG URLs for all four figures, and three Medium pull quotes.
+
+Once the files are on `main`, open **Stories → Import a story** and paste the [GitHub article URL](https://github.com/gouthamaenugu/postgres-failover-cache-study/blob/main/docs/medium-article.md). If the import misses content, open the [raw Markdown](https://raw.githubusercontent.com/gouthamaenugu/postgres-failover-cache-study/main/docs/medium-article.md), paste it into a new draft, and apply the title, subtitle, pull quotes, and section breaks in the editor. Preview the code blocks, figure captions, and alt text, and upload the PNGs if they did not carry over. [Medium import guide](https://help.medium.com/hc/en-us/articles/214550207-Importing-a-post-to-Medium)
+
+Recommended Medium Topics are **PostgreSQL**, **Distributed Systems**, **Caching**, **Database Engineering**, and **Systems Engineering**.
+
+## Substack
 
 Paste the article into a draft and insert the figures in order using the raw URLs once the files are on `main`. If the editor requires an upload, download each PNG first. Check that tables, code blocks, and image alt text survived the import in the draft preview.
 
@@ -38,4 +46,6 @@ Paste the article into a draft and insert the figures in order using the raw URL
 | Creator commit beyond the promotion cut | [02-lost-creator-bracket.png](https://raw.githubusercontent.com/gouthamaenugu/postgres-failover-cache-study/main/docs/diagrams/02-lost-creator-bracket.png) |
 | Detached-worker fencing | [03-detached-worker-fencing.png](https://raw.githubusercontent.com/gouthamaenugu/postgres-failover-cache-study/main/docs/diagrams/03-detached-worker-fencing.png) |
 
-After changing a Mermaid sequence, run `python3 -B docs/diagrams/render_diagrams.py` from the repository root. Export the refreshed SVGs to PNG at 2× scale and strip image metadata before saving. [Source article](engineering-deep-dive-blog.md)
+## Regenerate the figures
+
+From the repository root, run `python3 -B docs/diagrams/render_diagrams.py` to rebuild the SVGs. On macOS, add `--png` to also export the benchmark at 2× using the same CoreSVG and ImageIO pipeline and PNG chunk filtering as Figures 1–3. [Source article](engineering-deep-dive-blog.md)

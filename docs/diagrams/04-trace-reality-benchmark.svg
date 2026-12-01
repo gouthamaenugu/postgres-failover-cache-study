@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="688" viewBox="0 0 1040 688" role="img" aria-labelledby="title description" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif">
+<title id="title">Trace reality: how much winner SQL can a warm cache avoid?</title>
+<desc id="description">Of 2,500 read batches, 2,466 batches (98.64%) are forced to hit winner SQL. Each has at least one of 11,518 unseeded, never-written keys seen in one batch. At most 34 batches (1.36%) could avoid SQL with free, instant certification. Foreground payload queries · 2,500 immediate SQL · 2,498 bulk / empty / Geode. Only 2 calls saved. Immediate batched SQL: 96.18% within 2 ms, writer p99 2.702 ms (1.00×), warm-up —. Bulk SQL warm-up: 95.94% within 2 ms, writer p99 6.993 ms, warm-up 10.80 ms. Pre-cut Geode: 94.13% within 2 ms, writer p99 4.863 ms (1.80×), warm-up 116.92 ms plus 428.13 ms pre-cut capture. Single shared-host diagnostic (Cluster 4 prefix); batch bound is schedule-exact.</desc>
+<rect x="0" y="0" width="1040" height="688" rx="0" fill="#ffffff" stroke="none"/>
+<text x="42" y="48" text-anchor="start" font-size="29" font-weight="700" fill="#1e293b">Trace reality: how much winner SQL can a warm cache avoid?</text>
+<rect x="32" y="76" width="976" height="254" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="54" y="114" text-anchor="start" font-size="23" font-weight="700" fill="#1e293b">A · Twitter Cluster 4 Batch-Miss Bound</text>
+<text x="986" y="114" text-anchor="end" font-size="17" font-weight="600" fill="#1e293b">2,500 read batches</text>
+<text x="54" y="156" text-anchor="start" font-size="22" font-weight="700" fill="#b91c1c">2,466 batches (98.64%)</text>
+<text x="986" y="156" text-anchor="end" font-size="22" font-weight="700" fill="#0f766e">34 batches (1.36%)</text>
+<defs><clipPath id="batch-share">
+<rect x="54" y="173" width="932" height="24" rx="6" fill="#ffffff" stroke="none"/>
+</clipPath></defs>
+<g clip-path="url(#batch-share)">
+<rect x="54" y="173" width="932" height="24" rx="0" fill="#0f766e" stroke="none"/>
+<rect x="54" y="173" width="919.325" height="24" rx="0" fill="#b91c1c" stroke="none"/>
+</g>
+<text x="54" y="222" text-anchor="start" font-size="17" font-weight="700" fill="#1e293b">Forced to hit winner SQL</text>
+<text x="54" y="245" text-anchor="start" font-size="16" font-weight="500" fill="#1e293b">Each has at least one of 11,518 unseeded, never-written keys seen in one batch.</text>
+<text x="986" y="222" text-anchor="end" font-size="17" font-weight="700" fill="#1e293b">Theoretical ceiling</text>
+<text x="986" y="245" text-anchor="end" font-size="16" font-weight="500" fill="#1e293b">With free, instant certification.</text>
+<rect x="54" y="268" width="932" height="42" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="70" y="295" text-anchor="start" font-size="16" font-weight="600" fill="#1e293b">Foreground payload queries · 2,500 immediate SQL · 2,498 bulk / empty / Geode</text>
+<text x="970" y="295" text-anchor="end" font-size="16" font-weight="700" fill="#b45309">Only 2 calls saved</text>
+<rect x="32" y="350" width="976" height="288" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="54" y="388" text-anchor="start" font-size="23" font-weight="700" fill="#1e293b">B · Cluster 4 Diagnostic</text>
+<text x="70" y="422" text-anchor="start" font-size="17" font-weight="600" fill="#1e293b">Policy</text>
+<text x="340" y="422" text-anchor="start" font-size="17" font-weight="600" fill="#1e293b">Reads within 2 ms (SLO)</text>
+<text x="600" y="422" text-anchor="start" font-size="17" font-weight="600" fill="#1e293b">Writer p99</text>
+<text x="780" y="422" text-anchor="start" font-size="17" font-weight="600" fill="#1e293b">Warm-up / capture</text>
+<rect x="54" y="437" width="932" height="54" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="70" y="470" text-anchor="start" font-size="17" font-weight="700" fill="#1e293b">Immediate batched SQL</text>
+<rect x="340" y="459" width="152" height="10" rx="5" fill="#f0fdfa" stroke="#cbd5e1"/>
+<rect x="340" y="459" width="146.189" height="10" rx="5" fill="#0f766e" stroke="none"/>
+<text x="567" y="470" text-anchor="end" font-size="17" font-weight="700" fill="#1e293b">96.18%</text>
+<text x="600" y="470" text-anchor="start" font-size="17" font-weight="600" fill="#1e293b">2.702 ms (1.00×)</text>
+<text x="780" y="470" text-anchor="start" font-size="17" font-weight="600" fill="#1e293b">—</text>
+<rect x="54" y="498" width="932" height="54" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="70" y="531" text-anchor="start" font-size="17" font-weight="700" fill="#1e293b">Bulk SQL warm-up</text>
+<rect x="340" y="520" width="152" height="10" rx="5" fill="#f0fdfa" stroke="#cbd5e1"/>
+<rect x="340" y="520" width="145.831" height="10" rx="5" fill="#0f766e" stroke="none"/>
+<text x="567" y="531" text-anchor="end" font-size="17" font-weight="700" fill="#1e293b">95.94%</text>
+<text x="600" y="531" text-anchor="start" font-size="17" font-weight="600" fill="#1e293b">6.993 ms</text>
+<text x="780" y="531" text-anchor="start" font-size="17" font-weight="600" fill="#1e293b">10.80 ms</text>
+<rect x="54" y="559" width="932" height="54" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="70" y="592" text-anchor="start" font-size="17" font-weight="700" fill="#1e293b">Pre-cut Geode</text>
+<rect x="340" y="581" width="152" height="10" rx="5" fill="#f0fdfa" stroke="#cbd5e1"/>
+<rect x="340" y="581" width="143.071" height="10" rx="5" fill="#0f766e" stroke="none"/>
+<text x="567" y="592" text-anchor="end" font-size="17" font-weight="700" fill="#1e293b">94.13%</text>
+<text x="600" y="592" text-anchor="start" font-size="17" font-weight="600" fill="#1e293b">4.863 ms (1.80×)</text>
+<text x="780" y="582" text-anchor="start" font-size="17" font-weight="600" fill="#1e293b">116.92 ms</text>
+<text x="780" y="602" text-anchor="start" font-size="15" font-weight="500" fill="#b45309">+ 428.13 ms pre-cut capture</text>
+<text x="42" y="667" text-anchor="start" font-size="15" font-weight="500" fill="#1e293b">Single shared-host diagnostic (Cluster 4 prefix); batch bound is schedule-exact.</text>
+</svg>

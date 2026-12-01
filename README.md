@@ -4,7 +4,7 @@
 
 After a physical standby wins promotion, a value read on the old primary can disagree with the winner. Even a value that was correct at promotion can become stale when writes resume or a detached worker commits. This artifact asks which observations justify serving a cached value and how much winner SQL a cache could avoid on four public trace prefixes.
 
-[Engineering deep dive](docs/engineering-deep-dive-blog.md) · [Publication-ready Markdown](docs/engineering-deep-dive-blog-publish.md) · [Publishing guide](docs/PUBLISHING.md)
+[Engineering deep dive](docs/engineering-deep-dive-blog.md) · [Publication-ready Markdown](docs/engineering-deep-dive-blog-publish.md) · [Medium-ready edition](docs/medium-article.md) · [Publishing guide](docs/PUBLISHING.md)
 
 | Study | Finding |
 | --- | --- |
