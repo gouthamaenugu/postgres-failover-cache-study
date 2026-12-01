@@ -1,0 +1,6 @@
+{
+  "url": "https://ftp.pdl.cmu.edu/pub/datasets/twemcacheWorkload/open_source/cluster4.sort.zst",
+  "compressed_bytes": 4194304,
+  "compressed_sha256": "e6f2c0ed9fe6746ffe016db8a795bf626f2ab72389112b7f42a975608d2dde2e",
+  "decoded_record_sha256": "8f687de482062573d009893cf773cd3161add77b684d812d10d8b5c687f93aa9"
+}

@@ -1,0 +1,233 @@
+{
+  "events": [
+    {
+      "schedule": "cold old gateway",
+      "key": 1,
+      "reference": "original",
+      "reply": {
+        "path": "sql",
+        "value": "original"
+      }
+    },
+    {
+      "schedule": "old cache hit before retirement",
+      "key": 1,
+      "reference": "original",
+      "reply": {
+        "path": "validated",
+        "value": "original"
+      }
+    },
+    {
+      "schedule": "prime second key",
+      "key": 2,
+      "reference": "other",
+      "reply": {
+        "path": "sql",
+        "value": "other"
+      }
+    },
+    {
+      "schedule": "retirement without second-key change",
+      "key": 2,
+      "reference": "other",
+      "reply": {
+        "path": "sql",
+        "value": "other"
+      }
+    },
+    {
+      "schedule": "old pending at cut, finished after new commit",
+      "key": 1,
+      "reference": "successor",
+      "reply": {
+        "path": "unavailable"
+      }
+    },
+    {
+      "schedule": "fresh old request after acknowledged commit",
+      "key": 1,
+      "reference": "successor",
+      "reply": {
+        "path": "unavailable"
+      }
+    },
+    {
+      "schedule": "successor can read during old partition",
+      "key": 1,
+      "reference": "successor",
+      "reply": {
+        "path": "sql",
+        "value": "successor"
+      }
+    },
+    {
+      "schedule": "successor cache hit",
+      "key": 1,
+      "reference": "successor",
+      "reply": {
+        "path": "validated",
+        "value": "successor"
+      }
+    },
+    {
+      "schedule": "old rejoins with retired proposal",
+      "key": 1,
+      "reference": "successor",
+      "reply": {
+        "path": "sql",
+        "value": "successor"
+      }
+    },
+    {
+      "schedule": "old fresh proposal on restored path",
+      "key": 1,
+      "reference": "successor",
+      "reply": {
+        "path": "validated",
+        "value": "successor"
+      }
+    },
+    {
+      "schedule": "same-epoch delayed proposal after update",
+      "key": 1,
+      "reference": "same-epoch-change",
+      "reply": {
+        "path": "sql",
+        "value": "same-epoch-change"
+      }
+    },
+    {
+      "schedule": "duplicate delivery",
+      "key": 1,
+      "reference": "same-epoch-change",
+      "reply": {
+        "path": "spent"
+      }
+    },
+    {
+      "schedule": "unaffected key after same-epoch change",
+      "key": 2,
+      "reference": "other",
+      "reply": {
+        "path": "validated",
+        "value": "other"
+      }
+    },
+    {
+      "schedule": "proposal from a different key",
+      "key": 1,
+      "reference": "same-epoch-change",
+      "reply": {
+        "path": "sql",
+        "value": "same-epoch-change"
+      }
+    },
+    {
+      "schedule": "uncommitted update on another session",
+      "key": 1,
+      "reference": "same-epoch-change",
+      "reply": {
+        "path": "validated",
+        "value": "same-epoch-change"
+      }
+    },
+    {
+      "schedule": "after rollback",
+      "key": 1,
+      "reference": "same-epoch-change",
+      "reply": {
+        "path": "validated",
+        "value": "same-epoch-change"
+      }
+    },
+    {
+      "schedule": "committed absence",
+      "key": 1,
+      "reference": null,
+      "reply": {
+        "path": "sql",
+        "value": null
+      }
+    },
+    {
+      "schedule": "old proposal after delete and reinsert",
+      "key": 1,
+      "reference": "reinsert",
+      "reply": {
+        "path": "sql",
+        "value": "reinsert"
+      }
+    },
+    {
+      "schedule": "new incarnation",
+      "key": 1,
+      "reference": "reinsert",
+      "reply": {
+        "path": "validated",
+        "value": "reinsert"
+      }
+    },
+    {
+      "schedule": "refresh other key to colliding version",
+      "key": 2,
+      "reference": "two-e",
+      "reply": {
+        "path": "sql",
+        "value": "two-e"
+      }
+    },
+    {
+      "schedule": "cross-key proposal with equal epoch and stamp",
+      "key": 1,
+      "reference": "reinsert",
+      "reply": {
+        "path": "sql",
+        "value": "reinsert"
+      }
+    }
+  ],
+  "outcomes": {
+    "sql": 11,
+    "validated": 7,
+    "unavailable": 2,
+    "spent": 1
+  },
+  "severed_established_tcp_paths": 1,
+  "bypass_counterexample": {
+    "old_private_offer": [
+      1,
+      1,
+      1,
+      "original"
+    ],
+    "winner_after_commit": "successor"
+  },
+  "final_guard_rows": [
+    [
+      1,
+      5
+    ],
+    [
+      2,
+      5
+    ]
+  ],
+  "payload_scan_loops_for_validated_hit": [
+    0
+  ],
+  "checked_equal_stamp_proposals": [
+    [
+      1,
+      2,
+      5,
+      "reinsert"
+    ],
+    [
+      2,
+      2,
+      5,
+      "two-e"
+    ]
+  ]
+}

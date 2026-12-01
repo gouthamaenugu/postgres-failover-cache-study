@@ -1,0 +1,394 @@
+{
+  "rows": [
+    {
+      "block": 1,
+      "arm": "bulk",
+      "reads": 36908,
+      "writes": 3092,
+      "errors": [],
+      "timely": {
+        "2": 35410,
+        "10": 36763,
+        "35": 36908
+      },
+      "pct": 95.94125934756693,
+      "first_touch": [
+        18264,
+        19104
+      ],
+      "first100ms": [
+        685,
+        729
+      ],
+      "writer_p99_ms": 6.992542,
+      "first_commit_service_ms": 6.370333,
+      "first_commit_launch_s": 2.279914416,
+      "launch_to_promo_s": 2.234086041,
+      "cold_process_start_s": 0.424801041,
+      "launch_to_teardown_s": 8.19361825,
+      "capture_ms": 0.000584,
+      "warm_end_ms": 17.211833,
+      "warm_duration_ms": 10.798166,
+      "fg_queries": 2498,
+      "fg_rows": 17641,
+      "per_backend": {
+        "reader0": {
+          "disk_B": 3465216,
+          "rel_B": 72908800,
+          "rel_ms": 105.57600000000001
+        },
+        "reader1": {
+          "disk_B": 3162112,
+          "rel_B": 72368128,
+          "rel_ms": 105.194
+        },
+        "writer": {
+          "disk_B": 2588672,
+          "rel_B": 8445952,
+          "rel_ms": 47.7
+        },
+        "warm": {
+          "disk_B": 0,
+          "rel_B": 17301504,
+          "rel_ms": 5.522
+        }
+      },
+      "fg_disk_read_MiB": 6.3203125,
+      "fg_rel_read_MiB": 138.546875,
+      "fg_read_ms": 210.77,
+      "fg_payload_rpc_ms": 966.740348,
+      "read_to_payload_rpc_ratio": 0.2180213129989274,
+      "direct_data": true,
+      "service_cpu_ms": {
+        "postgres": 948.070125,
+        "geode": null,
+        "controller": 676.005458,
+        "reaped_controller_children": 170.598
+      },
+      "capture_cpu_ms": {
+        "postgres": 0.272749,
+        "geode": null,
+        "controller": 0.190499,
+        "reaped_controller_children": 0.0
+      }
+    },
+    {
+      "block": 1,
+      "arm": "empty",
+      "reads": 36908,
+      "writes": 3092,
+      "errors": [],
+      "timely": {
+        "2": 35018,
+        "10": 36596,
+        "35": 36864
+      },
+      "pct": 94.87915898992088,
+      "first_touch": [
+        18081,
+        19104
+      ],
+      "first100ms": [
+        554,
+        729
+      ],
+      "writer_p99_ms": 9.621,
+      "first_commit_service_ms": 23.513667,
+      "first_commit_launch_s": 2.309921917,
+      "launch_to_promo_s": 2.242545208,
+      "cold_process_start_s": 0.40313175,
+      "launch_to_teardown_s": 8.118449417,
+      "capture_ms": 0.002459,
+      "warm_end_ms": 0.0,
+      "warm_duration_ms": 0.0,
+      "fg_queries": 2498,
+      "fg_rows": 19084,
+      "per_backend": {
+        "reader0": {
+          "disk_B": 3579904,
+          "rel_B": 78766080,
+          "rel_ms": 115.259
+        },
+        "reader1": {
+          "disk_B": 3170304,
+          "rel_B": 77946880,
+          "rel_ms": 111.404
+        },
+        "writer": {
+          "disk_B": 2633728,
+          "rel_B": 8028160,
+          "rel_ms": 48.149
+        },
+        "warm": {
+          "disk_B": 0,
+          "rel_B": 0,
+          "rel_ms": 0.0
+        }
+      },
+      "fg_disk_read_MiB": 6.4375,
+      "fg_rel_read_MiB": 149.453125,
+      "fg_read_ms": 226.663,
+      "fg_payload_rpc_ms": 997.725253,
+      "read_to_payload_rpc_ratio": 0.2271797765150884,
+      "direct_data": true,
+      "service_cpu_ms": {
+        "postgres": 909.211624,
+        "geode": null,
+        "controller": 713.797459,
+        "reaped_controller_children": 180.381
+      },
+      "capture_cpu_ms": {
+        "postgres": 0.046668,
+        "geode": null,
+        "controller": 0.144957,
+        "reaped_controller_children": 0.0
+      }
+    },
+    {
+      "block": 1,
+      "arm": "geode",
+      "reads": 36908,
+      "writes": 3092,
+      "errors": [],
+      "timely": {
+        "2": 34740,
+        "10": 36682,
+        "35": 36908
+      },
+      "pct": 94.12593475669232,
+      "first_touch": [
+        17958,
+        19104
+      ],
+      "first100ms": [
+        596,
+        729
+      ],
+      "writer_p99_ms": 4.862667,
+      "first_commit_service_ms": 6.741708,
+      "first_commit_launch_s": 7.705227625,
+      "launch_to_promo_s": 7.657987709,
+      "cold_process_start_s": 5.293670542,
+      "launch_to_teardown_s": 16.262722834,
+      "capture_ms": 428.131,
+      "warm_end_ms": 123.705083,
+      "warm_duration_ms": 116.922958,
+      "fg_queries": 2498,
+      "fg_rows": 17715,
+      "per_backend": {
+        "reader0": {
+          "disk_B": 4014080,
+          "rel_B": 73056256,
+          "rel_ms": 113.36399999999999
+        },
+        "reader1": {
+          "disk_B": 3719168,
+          "rel_B": 72466432,
+          "rel_ms": 104.409
+        },
+        "writer": {
+          "disk_B": 3121152,
+          "rel_B": 8249344,
+          "rel_ms": 49.634
+        },
+        "warm": {
+          "disk_B": 0,
+          "rel_B": 0,
+          "rel_ms": 0.0
+        }
+      },
+      "fg_disk_read_MiB": 7.375,
+      "fg_rel_read_MiB": 138.78125,
+      "fg_read_ms": 217.773,
+      "fg_payload_rpc_ms": 1020.935702,
+      "read_to_payload_rpc_ratio": 0.21330726271339662,
+      "direct_data": true,
+      "service_cpu_ms": {
+        "postgres": 935.467582,
+        "geode": 593.941082,
+        "controller": 705.8635,
+        "reaped_controller_children": 181.981
+      },
+      "capture_cpu_ms": {
+        "postgres": 13.682956,
+        "geode": 1101.252166,
+        "controller": 4.961751,
+        "reaped_controller_children": 0.0
+      }
+    },
+    {
+      "block": 1,
+      "arm": "nonce",
+      "reads": 36908,
+      "writes": 3092,
+      "errors": [],
+      "timely": {
+        "2": 35029,
+        "10": 36908,
+        "35": 36908
+      },
+      "pct": 94.90896282648748,
+      "first_touch": [
+        18146,
+        19104
+      ],
+      "first100ms": [
+        699,
+        729
+      ],
+      "writer_p99_ms": 4.041375,
+      "first_commit_service_ms": 5.949833,
+      "first_commit_launch_s": 2.65306425,
+      "launch_to_promo_s": 2.614463125,
+      "cold_process_start_s": 0.423412875,
+      "launch_to_teardown_s": 8.447397167,
+      "capture_ms": 11.003792,
+      "warm_end_ms": 0.0,
+      "warm_duration_ms": 0.0,
+      "fg_queries": 2500,
+      "fg_rows": 30774,
+      "per_backend": {
+        "reader0": {
+          "disk_B": 11730944,
+          "rel_B": 119267328,
+          "rel_ms": 212.906
+        },
+        "reader1": {
+          "disk_B": 10887168,
+          "rel_B": 119652352,
+          "rel_ms": 204.297
+        },
+        "writer": {
+          "disk_B": 2424832,
+          "rel_B": 26214400,
+          "rel_ms": 34.869
+        },
+        "warm": {
+          "disk_B": 0,
+          "rel_B": 0,
+          "rel_ms": 0.0
+        }
+      },
+      "fg_disk_read_MiB": 21.5703125,
+      "fg_rel_read_MiB": 227.8515625,
+      "fg_read_ms": 417.203,
+      "fg_payload_rpc_ms": 1046.981291,
+      "read_to_payload_rpc_ratio": 0.39848181012052103,
+      "direct_data": true,
+      "service_cpu_ms": {
+        "postgres": 1212.220375,
+        "geode": null,
+        "controller": 691.972875,
+        "reaped_controller_children": 149.973
+      },
+      "capture_cpu_ms": {
+        "postgres": 15.654082,
+        "geode": null,
+        "controller": 3.188458,
+        "reaped_controller_children": 0.0
+      }
+    },
+    {
+      "block": 1,
+      "arm": "sql",
+      "reads": 36908,
+      "writes": 3092,
+      "errors": [],
+      "timely": {
+        "2": 35497,
+        "10": 36861,
+        "35": 36908
+      },
+      "pct": 96.17698060041184,
+      "first_touch": [
+        18385,
+        19104
+      ],
+      "first100ms": [
+        714,
+        729
+      ],
+      "writer_p99_ms": 2.702083,
+      "first_commit_service_ms": 7.646541,
+      "first_commit_launch_s": 2.385437625,
+      "launch_to_promo_s": 2.335515084,
+      "cold_process_start_s": 0.419023334,
+      "launch_to_teardown_s": 8.181816042,
+      "capture_ms": 0.004291,
+      "warm_end_ms": 0.0,
+      "warm_duration_ms": 0.0,
+      "fg_queries": 2500,
+      "fg_rows": 35684,
+      "per_backend": {
+        "reader0": {
+          "disk_B": 11427840,
+          "rel_B": 119021568,
+          "rel_ms": 223.84900000000002
+        },
+        "reader1": {
+          "disk_B": 11567104,
+          "rel_B": 119234560,
+          "rel_ms": 222.58100000000002
+        },
+        "writer": {
+          "disk_B": 1982464,
+          "rel_B": 4497408,
+          "rel_ms": 17.425
+        },
+        "warm": {
+          "disk_B": 0,
+          "rel_B": 0,
+          "rel_ms": 0.0
+        }
+      },
+      "fg_disk_read_MiB": 21.9296875,
+      "fg_rel_read_MiB": 227.21875,
+      "fg_read_ms": 446.43000000000006,
+      "fg_payload_rpc_ms": 1310.503039,
+      "read_to_payload_rpc_ratio": 0.3406554481099529,
+      "direct_data": true,
+      "service_cpu_ms": {
+        "postgres": 983.465751,
+        "geode": null,
+        "controller": 581.198167,
+        "reaped_controller_children": 170.921
+      },
+      "capture_cpu_ms": {
+        "postgres": 0.120709,
+        "geode": null,
+        "controller": 0.222417,
+        "reaped_controller_children": 0.0
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "block": 1,
+      "complete": true,
+      "qualification": {
+        "direct": true,
+        "physical": true,
+        "io_limited": false,
+        "deadline_pressure": true,
+        "quiet": false
+      },
+      "gain_pp": {
+        "bulk": -1.81532459087461,
+        "empty": -0.7532242332285648,
+        "nonce": -0.783028069795165,
+        "sql": -2.051045843719521
+      },
+      "writer_ratio": 1.7995994201510463,
+      "outcome": {
+        "correct": true,
+        "sql": false,
+        "empty": false,
+        "nonce": false,
+        "bulk": false,
+        "writer": false
+      },
+      "pass_all": false
+    }
+  ],
+  "advance": false
+}

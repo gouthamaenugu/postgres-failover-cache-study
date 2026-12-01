@@ -1,0 +1,117 @@
+{
+  "arms": {
+    "concentrated": {
+      "admission_differences": [],
+      "page": {
+        "already_memoized_or_coalesced": 444,
+        "common-guard": 1,
+        "distinct_header_probes": 7,
+        "foreground_sql_selects": 4,
+        "header_selects": 2,
+        "incorrect_replies": [],
+        "offers": 512,
+        "owner_keys": 52,
+        "owner_requests": 4,
+        "owner_value_bytes": 26624,
+        "page-changed": 2,
+        "payload_keys": 19,
+        "payload_selects": 2,
+        "post_start_fallback_keys": 3,
+        "post_start_payload_selects": 1,
+        "responding_members_per_request_sum": 8,
+        "reuse": 49,
+        "sql_value_bytes": 9216
+      },
+      "wal": {
+        "already_memoized_or_coalesced": 444,
+        "common-guard": 1,
+        "distinct_header_probes": 0,
+        "foreground_sql_selects": 2,
+        "header_selects": 0,
+        "incorrect_replies": [],
+        "offers": 512,
+        "owner_keys": 52,
+        "owner_requests": 4,
+        "owner_value_bytes": 26624,
+        "page-changed": 2,
+        "payload_keys": 19,
+        "payload_selects": 2,
+        "post_start_fallback_keys": 3,
+        "post_start_payload_selects": 1,
+        "responding_members_per_request_sum": 8,
+        "reuse": 49,
+        "sql_value_bytes": 9216
+      }
+    },
+    "spread": {
+      "admission_differences": [],
+      "page": {
+        "already_memoized_or_coalesced": 23,
+        "common-guard": 1,
+        "distinct_header_probes": 178,
+        "foreground_sql_selects": 58,
+        "header_selects": 28,
+        "incorrect_replies": [],
+        "offers": 512,
+        "owner_keys": 473,
+        "owner_requests": 30,
+        "owner_value_bytes": 242176,
+        "page-changed": 67,
+        "payload_keys": 84,
+        "payload_selects": 30,
+        "post_start_fallback_keys": 68,
+        "post_start_payload_selects": 29,
+        "responding_members_per_request_sum": 60,
+        "reuse": 405,
+        "sql_value_bytes": 42496
+      },
+      "wal": {
+        "already_memoized_or_coalesced": 23,
+        "common-guard": 1,
+        "distinct_header_probes": 0,
+        "foreground_sql_selects": 30,
+        "header_selects": 0,
+        "incorrect_replies": [],
+        "offers": 512,
+        "owner_keys": 473,
+        "owner_requests": 30,
+        "owner_value_bytes": 242176,
+        "page-changed": 67,
+        "payload_keys": 84,
+        "payload_selects": 30,
+        "post_start_fallback_keys": 68,
+        "post_start_payload_selects": 29,
+        "responding_members_per_request_sum": 60,
+        "reuse": 405,
+        "sql_value_bytes": 42496
+      }
+    }
+  },
+  "diagnostics": {
+    "full_oracle_scans": 1,
+    "native_certify_admitted": 1794,
+    "native_certify_calls": 8,
+    "native_certify_keys": 2048,
+    "pending_header_selects": 1
+  },
+  "proof_cost": {
+    "interval_bytes": 185048,
+    "reader_bytes": 221352,
+    "reader_page_requests": 28,
+    "records": 31,
+    "target_index_blocks": 24
+  },
+  "setup": {
+    "inserted_rows": 8192,
+    "page_binding_publications": 1,
+    "receipt_batches": 8,
+    "receipt_lsn_samples": 16,
+    "receipt_timeline_checks": 16,
+    "receipt_transaction_setups": 8,
+    "region_entries": 2048,
+    "region_put_batches": 8,
+    "source_row_selects": 8,
+    "source_value_bytes": 1048576,
+    "wal_proof_publications": 1
+  }
+}

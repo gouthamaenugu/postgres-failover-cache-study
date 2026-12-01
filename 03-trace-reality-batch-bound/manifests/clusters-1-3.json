@@ -1,0 +1,89 @@
+{
+  "samples": [
+    {
+      "cluster": 1,
+      "source": {
+        "url": "https://ftp.pdl.cmu.edu/pub/datasets/twemcacheWorkload/open_source/cluster1.sort.zst",
+        "compressed_bytes": 4194304,
+        "compressed_sha256": "7d246d683f4d345e62188e3bd63e2457b89066225d743abd8b4ee9c8648a23ba",
+        "decoded_record_sha256": "a52b211acda15d1b4940c266984900a0a9a43f586dec140106b6c4ef430c03b3"
+      },
+      "cut_splits_tied_second": true,
+      "file_order": {
+        "candidate_keys": 2048,
+        "read_offers": 39791,
+        "mutations": 209,
+        "distinct_touched": 2861,
+        "potential_saved_payload_queries": 1583,
+        "saved_percent_of_reads": 3.9783,
+        "passes": true
+      },
+      "writes_first": {
+        "candidate_keys": 2048,
+        "read_offers": 39791,
+        "mutations": 209,
+        "distinct_touched": 2861,
+        "potential_saved_payload_queries": 1578,
+        "saved_percent_of_reads": 3.9657,
+        "passes": true
+      }
+    },
+    {
+      "cluster": 2,
+      "source": {
+        "url": "https://ftp.pdl.cmu.edu/pub/datasets/twemcacheWorkload/open_source/cluster2.sort.zst",
+        "compressed_bytes": 4194304,
+        "compressed_sha256": "6556cec19e142dc5a9e00f932268a212cc855cf89ab8d9a751b661ecffc914c6",
+        "decoded_record_sha256": "4c895010fa0f36f95d4cd9a09cd3e6f27a25bc3c32916e30b37a77b2ecd97e1b"
+      },
+      "cut_splits_tied_second": true,
+      "file_order": {
+        "candidate_keys": 2048,
+        "read_offers": 39930,
+        "mutations": 70,
+        "distinct_touched": 2019,
+        "potential_saved_payload_queries": 1011,
+        "saved_percent_of_reads": 2.5319,
+        "passes": true
+      },
+      "writes_first": {
+        "candidate_keys": 2048,
+        "read_offers": 39930,
+        "mutations": 70,
+        "distinct_touched": 2019,
+        "potential_saved_payload_queries": 1011,
+        "saved_percent_of_reads": 2.5319,
+        "passes": true
+      }
+    },
+    {
+      "cluster": 3,
+      "source": {
+        "url": "https://ftp.pdl.cmu.edu/pub/datasets/twemcacheWorkload/open_source/cluster3.sort.zst",
+        "compressed_bytes": 4194304,
+        "compressed_sha256": "c59272b170c0ebc9bc0734390234265684ecd1ebef874f9fe393953946f69ad2",
+        "decoded_record_sha256": "546564d145d0fd386fea5ed593f687b5379460a9a1a52c4f4bda9ace80f6ced5"
+      },
+      "cut_splits_tied_second": true,
+      "file_order": {
+        "candidate_keys": 2048,
+        "read_offers": 39678,
+        "mutations": 322,
+        "distinct_touched": 10785,
+        "potential_saved_payload_queries": 1100,
+        "saved_percent_of_reads": 2.7723,
+        "passes": true
+      },
+      "writes_first": {
+        "candidate_keys": 2048,
+        "read_offers": 39678,
+        "mutations": 322,
+        "distinct_touched": 10785,
+        "potential_saved_payload_queries": 1100,
+        "saved_percent_of_reads": 2.7723,
+        "passes": true
+      }
+    }
+  ],
+  "pass_count": 3
+}

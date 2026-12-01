@@ -1,0 +1,55 @@
+{
+  "bulk": {
+    "acknowledged_updates": 601,
+    "foreground_queries": 4393,
+    "foreground_rows": 12332,
+    "offered_read_batches": 7747,
+    "verified_positions": 119399,
+    "warmup_queries": 3,
+    "warmup_rows": 6144,
+    "writer_epoch_row_locks": 601
+  },
+  "empty": {
+    "acknowledged_updates": 601,
+    "foreground_queries": 5288,
+    "foreground_rows": 15624,
+    "offered_read_batches": 7747,
+    "verified_positions": 119399,
+    "writer_epoch_row_locks": 601
+  },
+  "geode": {
+    "acknowledged_updates": 601,
+    "foreground_queries": 4393,
+    "foreground_rows": 12332,
+    "offered_read_batches": 7747,
+    "owner_certified": 6144,
+    "owner_put_batches": 3,
+    "owner_query_batches": 48,
+    "owner_query_keys": 6144,
+    "proof_installs": 3,
+    "source_receipts": 6144,
+    "source_value_bytes": 30638,
+    "verified_positions": 119399,
+    "wal_bytes": 185528,
+    "wal_records": 21,
+    "writer_epoch_row_locks": 601
+  },
+  "nonce": {
+    "acknowledged_updates": 601,
+    "foreground_queries": 7457,
+    "foreground_rows": 37537,
+    "offered_read_batches": 7747,
+    "source_token_value_rows": 6144,
+    "token_positions": 59407,
+    "token_queries": 7257,
+    "trigger_stamp_updates": 601,
+    "verified_positions": 119399
+  },
+  "sql": {
+    "acknowledged_updates": 601,
+    "foreground_queries": 7747,
+    "foreground_rows": 96769,
+    "offered_read_batches": 7747,
+    "verified_positions": 119399
+  }
+}

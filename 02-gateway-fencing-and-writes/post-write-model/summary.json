@@ -1,0 +1,63 @@
+{
+  "frozen": {
+    "bad_histories": 58,
+    "bad_replies": 96,
+    "cache_installs": 60,
+    "cache_lookups": 180,
+    "commits": 180,
+    "histories": 60,
+    "initial_certificates": 120,
+    "payload_sql": 60,
+    "replies": 240,
+    "replies_from_cache": 180
+  },
+  "guarded": {
+    "bad_histories": 0,
+    "bad_replies": 0,
+    "cache_installs": 147,
+    "cache_lookups": 180,
+    "commits": 180,
+    "histories": 60,
+    "initial_certificates": 120,
+    "payload_sql": 147,
+    "replies": 240,
+    "replies_from_cache": 93,
+    "transactional_stamp_advances": 180,
+    "version_probes": 180
+  },
+  "retag": {
+    "bad_histories": 21,
+    "bad_replies": 24,
+    "cache_installs": 126,
+    "cache_lookups": 180,
+    "commits": 180,
+    "histories": 60,
+    "initial_certificates": 120,
+    "payload_sql": 126,
+    "replies": 240,
+    "replies_from_cache": 114,
+    "transactional_stamp_advances": 180,
+    "version_probes": 240
+  },
+  "sql": {
+    "bad_histories": 0,
+    "bad_replies": 0,
+    "commits": 180,
+    "histories": 60,
+    "payload_sql": 240,
+    "replies": 240
+  },
+  "sql-memo": {
+    "bad_histories": 0,
+    "bad_replies": 0,
+    "cache_installs": 221,
+    "cache_lookups": 180,
+    "commits": 180,
+    "histories": 60,
+    "payload_sql": 221,
+    "replies": 240,
+    "replies_from_cache": 19,
+    "transactional_stamp_advances": 180,
+    "version_probes": 80
+  }
+}

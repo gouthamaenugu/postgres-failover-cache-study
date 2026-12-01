@@ -1,0 +1,20 @@
+{
+  "old_observation_before": [
+    "original",
+    [
+      1,
+      0
+    ]
+  ],
+  "old_observation_after": [
+    "original",
+    [
+      1,
+      0
+    ]
+  ],
+  "winner_sql_after_ack": "replacement",
+  "new_gateway_after_ack": "replacement",
+  "isolated_gateway_still_alive": true,
+  "withheld": "application control messages; no physical network partition injected"
+}

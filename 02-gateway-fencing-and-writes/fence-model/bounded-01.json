@@ -1,0 +1,106 @@
+{
+  "schedules_per_variant": 40320,
+  "outcomes": {
+    "db/safe": {
+      "cache": 5088,
+      "sql": 21792,
+      "unavailable": 13440
+    },
+    "db/no-version": {
+      "cache": 8064,
+      "sql": 18816,
+      "unavailable": 13440,
+      "wrong": 2976
+    },
+    "db/recycle": {
+      "cache": 6192,
+      "sql": 20688,
+      "unavailable": 13440,
+      "wrong": 1104
+    },
+    "ingress/safe": {
+      "cache": 9632,
+      "sql": 30688
+    },
+    "ingress/no-route": {
+      "cache": 21728,
+      "sql": 18592,
+      "wrong": 616
+    },
+    "ingress/no-generation": {
+      "cache": 12320,
+      "sql": 28000,
+      "wrong": 2408
+    }
+  },
+  "witnesses": {
+    "db/no-version": {
+      "events": [
+        "stage",
+        "down",
+        "up",
+        "delete",
+        "select",
+        "transfer",
+        "insert",
+        "update"
+      ],
+      "key": 0,
+      "route": "old",
+      "update_commits_if_present": false,
+      "served": "original",
+      "reference": null
+    },
+    "ingress/no-generation": {
+      "events": [
+        "stage",
+        "down",
+        "up",
+        "delete",
+        "select",
+        "transfer",
+        "insert",
+        "update"
+      ],
+      "key": 0,
+      "route": "old",
+      "update_commits_if_present": false,
+      "served": "original",
+      "reference": null
+    },
+    "db/recycle": {
+      "events": [
+        "stage",
+        "down",
+        "up",
+        "delete",
+        "insert",
+        "select",
+        "transfer",
+        "update"
+      ],
+      "key": 0,
+      "route": "old",
+      "update_commits_if_present": false,
+      "served": "original",
+      "reference": "reinsert"
+    },
+    "ingress/no-route": {
+      "events": [
+        "transfer",
+        "down",
+        "up",
+        "delete",
+        "stage",
+        "select",
+        "insert",
+        "update"
+      ],
+      "key": 0,
+      "route": "old",
+      "update_commits_if_present": false,
+      "served": "original",
+      "reference": null
+    }
+  }
+}

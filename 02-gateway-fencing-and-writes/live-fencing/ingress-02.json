@@ -1,0 +1,126 @@
+{
+  "events": [
+    {
+      "schedule": "old cold",
+      "reply": [
+        "sql",
+        "original"
+      ],
+      "sql_reference": "original"
+    },
+    {
+      "schedule": "old hit",
+      "reply": [
+        "cache",
+        "original"
+      ],
+      "sql_reference": "original"
+    },
+    {
+      "schedule": "old delayed response after new commit",
+      "reply": [
+        "sql",
+        "successor"
+      ],
+      "sql_reference": "successor"
+    },
+    {
+      "schedule": "fresh request routed to old after new commit",
+      "reply": [
+        "sql",
+        "successor"
+      ],
+      "sql_reference": "successor"
+    },
+    {
+      "schedule": "duplicate delayed response",
+      "reply": [
+        "spent"
+      ],
+      "sql_reference": "successor"
+    },
+    {
+      "schedule": "current owner fast hit",
+      "reply": [
+        "cache",
+        "successor"
+      ],
+      "sql_reference": "successor"
+    },
+    {
+      "schedule": "prime unaffected key",
+      "reply": [
+        "sql",
+        "other"
+      ],
+      "sql_reference": "other"
+    },
+    {
+      "schedule": "same-owner delayed response across commit",
+      "reply": [
+        "sql",
+        "same-owner"
+      ],
+      "sql_reference": "same-owner"
+    },
+    {
+      "schedule": "unaffected key across same commit",
+      "reply": [
+        "cache",
+        "other"
+      ],
+      "sql_reference": "other"
+    },
+    {
+      "schedule": "delayed before rollback",
+      "reply": [
+        "sql",
+        "same-owner"
+      ],
+      "sql_reference": "same-owner"
+    },
+    {
+      "schedule": "deleted",
+      "reply": [
+        "sql",
+        null
+      ],
+      "sql_reference": null
+    },
+    {
+      "schedule": "before delete and reinsert",
+      "reply": [
+        "sql",
+        "new-incarnation"
+      ],
+      "sql_reference": "new-incarnation"
+    },
+    {
+      "schedule": "reinsert handback",
+      "reply": [
+        "cache",
+        "new-incarnation"
+      ],
+      "sql_reference": "new-incarnation"
+    },
+    {
+      "schedule": "lost transfer acknowledgement",
+      "reply": [
+        "unavailable"
+      ],
+      "sql_reference": "new-incarnation"
+    }
+  ],
+  "costs": {
+    "worker_lookup": 20,
+    "winner_payload_select": 8,
+    "worker_fill": 7,
+    "authority_updates": 2,
+    "worker_begin": 5,
+    "guarded_mutation": 5,
+    "worker_finish": 5
+  },
+  "bypass_counterexample": "original",
+  "writer_after_lost_ack": "unavailable",
+  "winner_epoch_after_lost_ack": 3
+}

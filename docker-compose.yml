@@ -1,0 +1,10 @@
+services:
+  offline:
+    build: .
+    command: ["./reproduce.sh", "--offline"]
+  pg-witnesses:
+    build: .
+    command: ["./reproduce.sh", "--postgres"]
+    environment:
+      LOCKED_SO: /opt/pgext/locked.so
+# Optional Apache Geode 2.0.3 study context is described in README.md.

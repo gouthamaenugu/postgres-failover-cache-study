@@ -1,0 +1,733 @@
+{
+  "scope": "Selected fields from measured outputs. The component and synthetic experiments are archived measurements.",
+  "coherent_page_work": {
+    "score_sha256": "03e7413163ca935f250f3162a3b29ce622a602f8d80ce40a698e4588d7caf6ab",
+    "promotions": 6,
+    "replies": 36864,
+    "wrong_replies": 0,
+    "diagnostic_hint_record": "XLOG/FPI_FOR_HINT",
+    "diagnostic_hint_samples": [
+      {
+        "promotion": "promotion-1",
+        "key": 201,
+        "block": 18,
+        "first_page_lsn": 50360056,
+        "last_page_lsn": 50570016,
+        "record_end_lsn": 50570016,
+        "image_bytes": 6052
+      },
+      {
+        "promotion": "promotion-2",
+        "key": 201,
+        "block": 18,
+        "first_page_lsn": 50360056,
+        "last_page_lsn": 50570016,
+        "record_end_lsn": 50570016,
+        "image_bytes": 6052
+      },
+      {
+        "promotion": "promotion-3",
+        "key": 201,
+        "block": 18,
+        "first_page_lsn": 50360056,
+        "last_page_lsn": 50570016,
+        "record_end_lsn": 50570016,
+        "image_bytes": 6052
+      },
+      {
+        "promotion": "promotion-4",
+        "key": 201,
+        "block": 18,
+        "first_page_lsn": 50360056,
+        "last_page_lsn": 50570016,
+        "record_end_lsn": 50570016,
+        "image_bytes": 6052
+      },
+      {
+        "promotion": "promotion-5",
+        "key": 201,
+        "block": 18,
+        "first_page_lsn": 50360056,
+        "last_page_lsn": 50570016,
+        "record_end_lsn": 50570016,
+        "image_bytes": 6052
+      },
+      {
+        "promotion": "promotion-6",
+        "key": 201,
+        "block": 18,
+        "first_page_lsn": 50360056,
+        "last_page_lsn": 50570016,
+        "record_end_lsn": 50570016,
+        "image_bytes": 6052
+      }
+    ],
+    "spread_fallbacks": [
+      {
+        "promotion": "promotion-1",
+        "temperature": "cold",
+        "keys": [
+          199,
+          205,
+          206
+        ],
+        "page_lsn": 50579976
+      },
+      {
+        "promotion": "promotion-1",
+        "temperature": "warm",
+        "keys": [
+          199,
+          205,
+          206
+        ],
+        "page_lsn": 50579976
+      },
+      {
+        "promotion": "promotion-2",
+        "temperature": "cold",
+        "keys": [
+          199,
+          205,
+          206
+        ],
+        "page_lsn": 50579976
+      },
+      {
+        "promotion": "promotion-2",
+        "temperature": "warm",
+        "keys": [
+          199,
+          205,
+          206
+        ],
+        "page_lsn": 50579976
+      },
+      {
+        "promotion": "promotion-3",
+        "temperature": "cold",
+        "keys": [
+          199,
+          205,
+          206
+        ],
+        "page_lsn": 50579976
+      },
+      {
+        "promotion": "promotion-3",
+        "temperature": "warm",
+        "keys": [
+          199,
+          205,
+          206
+        ],
+        "page_lsn": 50579976
+      },
+      {
+        "promotion": "promotion-4",
+        "temperature": "cold",
+        "keys": [
+          199,
+          205,
+          206
+        ],
+        "page_lsn": 50579976
+      },
+      {
+        "promotion": "promotion-4",
+        "temperature": "warm",
+        "keys": [
+          199,
+          205,
+          206
+        ],
+        "page_lsn": 50579976
+      },
+      {
+        "promotion": "promotion-5",
+        "temperature": "cold",
+        "keys": [
+          199,
+          205,
+          206
+        ],
+        "page_lsn": 50579976
+      },
+      {
+        "promotion": "promotion-5",
+        "temperature": "warm",
+        "keys": [
+          199,
+          205,
+          206
+        ],
+        "page_lsn": 50579976
+      },
+      {
+        "promotion": "promotion-6",
+        "temperature": "cold",
+        "keys": [
+          199,
+          205,
+          206
+        ],
+        "page_lsn": 50579976
+      },
+      {
+        "promotion": "promotion-6",
+        "temperature": "warm",
+        "keys": [
+          199,
+          205,
+          206
+        ],
+        "page_lsn": 50579976
+      }
+    ],
+    "cold_spread": [
+      {
+        "promotion": "promotion-1",
+        "offers_per_arm": 512,
+        "target_buffer_misses": {
+          "demand": 188,
+          "page": 188,
+          "wal": 34
+        }
+      },
+      {
+        "promotion": "promotion-2",
+        "offers_per_arm": 512,
+        "target_buffer_misses": {
+          "demand": 188,
+          "page": 188,
+          "wal": 34
+        }
+      },
+      {
+        "promotion": "promotion-3",
+        "offers_per_arm": 512,
+        "target_buffer_misses": {
+          "demand": 188,
+          "page": 188,
+          "wal": 34
+        }
+      },
+      {
+        "promotion": "promotion-4",
+        "offers_per_arm": 512,
+        "target_buffer_misses": {
+          "demand": 188,
+          "page": 188,
+          "wal": 34
+        }
+      },
+      {
+        "promotion": "promotion-5",
+        "offers_per_arm": 512,
+        "target_buffer_misses": {
+          "demand": 188,
+          "page": 188,
+          "wal": 34
+        }
+      },
+      {
+        "promotion": "promotion-6",
+        "offers_per_arm": 512,
+        "target_buffer_misses": {
+          "demand": 188,
+          "page": 188,
+          "wal": 34
+        }
+      }
+    ]
+  },
+  "twitter_clusters_1_to_3": [
+    {
+      "cluster": 1,
+      "reads": 39791,
+      "writes": 209,
+      "foreground_payload_sql": {
+        "bulk": 997,
+        "empty": 1461,
+        "geode": 997,
+        "nonce": 2348,
+        "sql": 2586
+      }
+    },
+    {
+      "cluster": 2,
+      "reads": 39930,
+      "writes": 70,
+      "foreground_payload_sql": {
+        "bulk": 840,
+        "empty": 1265,
+        "geode": 840,
+        "nonce": 2498,
+        "sql": 2529
+      }
+    },
+    {
+      "cluster": 3,
+      "reads": 39678,
+      "writes": 322,
+      "foreground_payload_sql": {
+        "bulk": 2556,
+        "empty": 2562,
+        "geode": 2556,
+        "nonce": 2611,
+        "sql": 2632
+      }
+    }
+  ],
+  "r17_synthetic_hot_wave": {
+    "score_sha256": {
+      "limited-1-w4-score.json": "36d2efb8f0b1b077375645c74ae9e331f88d515a54f95d869beb64f1af2492d8",
+      "limited-1-score.json": "dfe096b9f0a2b78bd4fb81a875a3c55fddf3b7b70057c3566c81a2902faf5d5f",
+      "limited-4-w4-score.json": "7902fa415f9f5c036c4e7b6a6872a6fa02538e570f09dc1190773fd12dbc6183",
+      "limited-4-score.json": "305fc1377a9f055bc628ac5047b7d59587b7aa33e9812a1136d01ec3abe0c988",
+      "ample-1-w4-score.json": "ed34df29873eba377e21e7f62b601849d86d5131beaa59d800f9a11d4b665470",
+      "ample-1-score.json": "3e6d00bd44274aeb08b8f98dddd86fc6641da5420a612cfda4e8e491e5574138",
+      "ample-4-w4-score.json": "945baf1a11326be33842318fbbb8499b00ddce2bad622b31845368de53751ca2",
+      "ample-4-score.json": "985f96334f86b125a3c972ea13ed83b0c836e08cb3481f51e70c741ff6bf52d6"
+    },
+    "array_order": [
+      "standalone_sql",
+      "memoized_winner_sql",
+      "remote_geode"
+    ],
+    "matched_triplets": [
+      {
+        "buffer_mib": 2,
+        "lanes": 1,
+        "positions_per_request": 4,
+        "block": 1,
+        "common_horizon_ns": 609805542,
+        "due_positions": 9760,
+        "exact_foreground_positions": [
+          9236,
+          7820,
+          6364
+        ],
+        "writer_offer_to_commit_ack_ns": [
+          732926417,
+          614331083,
+          761537542
+        ]
+      },
+      {
+        "buffer_mib": 2,
+        "lanes": 1,
+        "positions_per_request": 4,
+        "block": 2,
+        "common_horizon_ns": 597636833,
+        "due_positions": 9564,
+        "exact_foreground_positions": [
+          7616,
+          7668,
+          6344
+        ],
+        "writer_offer_to_commit_ack_ns": [
+          605995125,
+          602521000,
+          714388875
+        ]
+      },
+      {
+        "buffer_mib": 2,
+        "lanes": 1,
+        "positions_per_request": 4,
+        "block": 3,
+        "common_horizon_ns": 656502458,
+        "due_positions": 10508,
+        "exact_foreground_positions": [
+          8412,
+          8312,
+          6088
+        ],
+        "writer_offer_to_commit_ack_ns": [
+          675681375,
+          661555541,
+          760697541
+        ]
+      },
+      {
+        "buffer_mib": 2,
+        "lanes": 1,
+        "positions_per_request": 16,
+        "block": 1,
+        "common_horizon_ns": 595084500,
+        "due_positions": 9520,
+        "exact_foreground_positions": [
+          7776,
+          7552,
+          9424
+        ],
+        "writer_offer_to_commit_ack_ns": [
+          618282625,
+          599893833,
+          754684875
+        ]
+      },
+      {
+        "buffer_mib": 2,
+        "lanes": 1,
+        "positions_per_request": 16,
+        "block": 2,
+        "common_horizon_ns": 578167667,
+        "due_positions": 9248,
+        "exact_foreground_positions": [
+          7472,
+          7968,
+          8096
+        ],
+        "writer_offer_to_commit_ack_ns": [
+          582933958,
+          624903709,
+          640321167
+        ]
+      },
+      {
+        "buffer_mib": 2,
+        "lanes": 1,
+        "positions_per_request": 16,
+        "block": 3,
+        "common_horizon_ns": 694370500,
+        "due_positions": 11104,
+        "exact_foreground_positions": [
+          9216,
+          8464,
+          9472
+        ],
+        "writer_offer_to_commit_ack_ns": [
+          705368833,
+          701706917,
+          759503417
+        ]
+      },
+      {
+        "buffer_mib": 2,
+        "lanes": 4,
+        "positions_per_request": 4,
+        "block": 1,
+        "common_horizon_ns": 631615166,
+        "due_positions": 10108,
+        "exact_foreground_positions": [
+          8060,
+          8204,
+          9808
+        ],
+        "writer_offer_to_commit_ack_ns": [
+          655665875,
+          636007875,
+          780737291
+        ]
+      },
+      {
+        "buffer_mib": 2,
+        "lanes": 4,
+        "positions_per_request": 4,
+        "block": 2,
+        "common_horizon_ns": 625838084,
+        "due_positions": 10016,
+        "exact_foreground_positions": [
+          7804,
+          7992,
+          10008
+        ],
+        "writer_offer_to_commit_ack_ns": [
+          630527875,
+          641911042,
+          861416042
+        ]
+      },
+      {
+        "buffer_mib": 2,
+        "lanes": 4,
+        "positions_per_request": 4,
+        "block": 3,
+        "common_horizon_ns": 711130541,
+        "due_positions": 11380,
+        "exact_foreground_positions": [
+          8788,
+          9248,
+          10288
+        ],
+        "writer_offer_to_commit_ack_ns": [
+          722627417,
+          716152875,
+          830344917
+        ]
+      },
+      {
+        "buffer_mib": 2,
+        "lanes": 4,
+        "positions_per_request": 16,
+        "block": 1,
+        "common_horizon_ns": 594087250,
+        "due_positions": 9504,
+        "exact_foreground_positions": [
+          8176,
+          8144,
+          8512
+        ],
+        "writer_offer_to_commit_ack_ns": [
+          621994250,
+          599327250,
+          654220459
+        ]
+      },
+      {
+        "buffer_mib": 2,
+        "lanes": 4,
+        "positions_per_request": 16,
+        "block": 2,
+        "common_horizon_ns": 594397958,
+        "due_positions": 9504,
+        "exact_foreground_positions": [
+          7920,
+          8448,
+          9504
+        ],
+        "writer_offer_to_commit_ack_ns": [
+          598932000,
+          657579000,
+          898523166
+        ]
+      },
+      {
+        "buffer_mib": 2,
+        "lanes": 4,
+        "positions_per_request": 16,
+        "block": 3,
+        "common_horizon_ns": 641263959,
+        "due_positions": 10256,
+        "exact_foreground_positions": [
+          8432,
+          8032,
+          10128
+        ],
+        "writer_offer_to_commit_ack_ns": [
+          662911833,
+          646528042,
+          825873500
+        ]
+      },
+      {
+        "buffer_mib": 96,
+        "lanes": 1,
+        "positions_per_request": 4,
+        "block": 1,
+        "common_horizon_ns": 208699583,
+        "due_positions": 3340,
+        "exact_foreground_positions": [
+          1404,
+          1228,
+          744
+        ],
+        "writer_offer_to_commit_ack_ns": [
+          225121833,
+          212803416,
+          259746417
+        ]
+      },
+      {
+        "buffer_mib": 96,
+        "lanes": 1,
+        "positions_per_request": 4,
+        "block": 2,
+        "common_horizon_ns": 186634500,
+        "due_positions": 2988,
+        "exact_foreground_positions": [
+          1220,
+          1204,
+          748
+        ],
+        "writer_offer_to_commit_ack_ns": [
+          200643666,
+          190078333,
+          264539750
+        ]
+      },
+      {
+        "buffer_mib": 96,
+        "lanes": 1,
+        "positions_per_request": 4,
+        "block": 3,
+        "common_horizon_ns": 204219750,
+        "due_positions": 3268,
+        "exact_foreground_positions": [
+          1292,
+          1364,
+          708
+        ],
+        "writer_offer_to_commit_ack_ns": [
+          208340833,
+          210766708,
+          282769667
+        ]
+      },
+      {
+        "buffer_mib": 96,
+        "lanes": 1,
+        "positions_per_request": 16,
+        "block": 1,
+        "common_horizon_ns": 188625666,
+        "due_positions": 3008,
+        "exact_foreground_positions": [
+          1280,
+          1312,
+          1216
+        ],
+        "writer_offer_to_commit_ack_ns": [
+          192319500,
+          220629792,
+          246253333
+        ]
+      },
+      {
+        "buffer_mib": 96,
+        "lanes": 1,
+        "positions_per_request": 16,
+        "block": 2,
+        "common_horizon_ns": 201090792,
+        "due_positions": 3216,
+        "exact_foreground_positions": [
+          1296,
+          1488,
+          1216
+        ],
+        "writer_offer_to_commit_ack_ns": [
+          204826375,
+          210773166,
+          246912916
+        ]
+      },
+      {
+        "buffer_mib": 96,
+        "lanes": 1,
+        "positions_per_request": 16,
+        "block": 3,
+        "common_horizon_ns": 208517583,
+        "due_positions": 3328,
+        "exact_foreground_positions": [
+          1584,
+          1472,
+          1392
+        ],
+        "writer_offer_to_commit_ack_ns": [
+          227101417,
+          212154458,
+          254178041
+        ]
+      },
+      {
+        "buffer_mib": 96,
+        "lanes": 4,
+        "positions_per_request": 4,
+        "block": 1,
+        "common_horizon_ns": 200000459,
+        "due_positions": 3204,
+        "exact_foreground_positions": [
+          1376,
+          1348,
+          1232
+        ],
+        "writer_offer_to_commit_ack_ns": [
+          203752834,
+          237934958,
+          296157292
+        ]
+      },
+      {
+        "buffer_mib": 96,
+        "lanes": 4,
+        "positions_per_request": 4,
+        "block": 2,
+        "common_horizon_ns": 183977500,
+        "due_positions": 2944,
+        "exact_foreground_positions": [
+          1256,
+          1240,
+          1812
+        ],
+        "writer_offer_to_commit_ack_ns": [
+          214108500,
+          187918125,
+          267118292
+        ]
+      },
+      {
+        "buffer_mib": 96,
+        "lanes": 4,
+        "positions_per_request": 4,
+        "block": 3,
+        "common_horizon_ns": 209018542,
+        "due_positions": 3348,
+        "exact_foreground_positions": [
+          1392,
+          1556,
+          1812
+        ],
+        "writer_offer_to_commit_ack_ns": [
+          213575625,
+          219235917,
+          299703250
+        ]
+      },
+      {
+        "buffer_mib": 96,
+        "lanes": 4,
+        "positions_per_request": 16,
+        "block": 1,
+        "common_horizon_ns": 205766000,
+        "due_positions": 3296,
+        "exact_foreground_positions": [
+          2032,
+          1744,
+          1616
+        ],
+        "writer_offer_to_commit_ack_ns": [
+          210005291,
+          214356958,
+          244760959
+        ]
+      },
+      {
+        "buffer_mib": 96,
+        "lanes": 4,
+        "positions_per_request": 16,
+        "block": 2,
+        "common_horizon_ns": 188544125,
+        "due_positions": 3008,
+        "exact_foreground_positions": [
+          1328,
+          1632,
+          1776
+        ],
+        "writer_offer_to_commit_ack_ns": [
+          211549500,
+          192672958,
+          262004417
+        ]
+      },
+      {
+        "buffer_mib": 96,
+        "lanes": 4,
+        "positions_per_request": 16,
+        "block": 3,
+        "common_horizon_ns": 210593042,
+        "due_positions": 3360,
+        "exact_foreground_positions": [
+          1728,
+          1744,
+          1840
+        ],
+        "writer_offer_to_commit_ack_ns": [
+          250471667,
+          214749833,
+          287387750
+        ]
+      }
+    ]
+  }
+}

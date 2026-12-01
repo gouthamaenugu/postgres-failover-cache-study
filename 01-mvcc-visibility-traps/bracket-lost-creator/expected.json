@@ -1,0 +1,20 @@
+{
+  "cut": 50356272,
+  "inside_L": 50331688,
+  "modification_end": 50346408,
+  "old_block_max": 50346408,
+  "inside_U": 50346448,
+  "inserted_end": 50351680,
+  "creator_block_max": 50351680,
+  "creator_L": 50356272,
+  "lost_commit_end": 50356312,
+  "creator_U": 50356312,
+  "winner_answers": {
+    "1": [
+      "updated"
+    ],
+    "991": []
+  },
+  "old_records": 10,
+  "source_records": 11
+}

@@ -1,0 +1,113 @@
+{
+  "counts": {
+    "guarded": {
+      "histories": 5508,
+      "observations": 10380,
+      "cache_selected": 1120,
+      "sql_fallback": 9260,
+      "wrong_histories": 0
+    },
+    "volatile_only": {
+      "histories": 8568,
+      "observations": 16140,
+      "cache_selected": 1738,
+      "sql_fallback": 14402,
+      "wrong_histories": 208,
+      "wrong_replies": 221
+    },
+    "no_lock": {
+      "histories": 8568,
+      "observations": 16140,
+      "cache_selected": 1738,
+      "sql_fallback": 14402,
+      "wrong_histories": 69,
+      "wrong_replies": 73
+    },
+    "no_token_check": {
+      "histories": 5508,
+      "observations": 10380,
+      "cache_selected": 1120,
+      "sql_fallback": 9260,
+      "wrong_histories": 139,
+      "wrong_replies": 148
+    },
+    "accept_old_message": {
+      "histories": 5508,
+      "observations": 10380,
+      "cache_selected": 1660,
+      "sql_fallback": 8720,
+      "wrong_histories": 423,
+      "wrong_replies": 438
+    }
+  },
+  "first_counterexamples": {
+    "accept_old_message": {
+      "events": [
+        "crash",
+        "old_guard",
+        "old_finish",
+        "rotate",
+        "snapshot",
+        "install",
+        "read",
+        "new_begin",
+        "old_callback",
+        "new_commit"
+      ],
+      "old_commit": true,
+      "selected": "old-writer-commit",
+      "reference": "new-writer-commit"
+    },
+    "volatile_only": {
+      "events": [
+        "crash",
+        "old_guard",
+        "rotate",
+        "snapshot",
+        "old_finish",
+        "install",
+        "old_callback",
+        "read",
+        "new_begin",
+        "new_commit"
+      ],
+      "old_commit": true,
+      "selected": "original",
+      "reference": "old-writer-commit"
+    },
+    "no_lock": {
+      "events": [
+        "crash",
+        "old_guard",
+        "rotate",
+        "snapshot",
+        "old_finish",
+        "install",
+        "old_callback",
+        "read",
+        "new_begin",
+        "new_commit"
+      ],
+      "old_commit": true,
+      "selected": "original",
+      "reference": "old-writer-commit"
+    },
+    "no_token_check": {
+      "events": [
+        "crash",
+        "rotate",
+        "old_guard",
+        "snapshot",
+        "old_finish",
+        "install",
+        "old_callback",
+        "read",
+        "new_begin",
+        "new_commit"
+      ],
+      "old_commit": true,
+      "selected": "original",
+      "reference": "old-writer-commit"
+    }
+  }
+}

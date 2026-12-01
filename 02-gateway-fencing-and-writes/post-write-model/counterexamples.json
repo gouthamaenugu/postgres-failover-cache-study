@@ -1,0 +1,1316 @@
+[
+  {
+    "arm": "frozen",
+    "failures": [
+      {
+        "actual": "initial",
+        "at": 4,
+        "expected": "replacement",
+        "key": "A",
+        "route": "reuse"
+      }
+    ],
+    "schedule": "UDISRPTB"
+  },
+  {
+    "arm": "frozen",
+    "failures": [
+      {
+        "actual": "initial",
+        "at": 3,
+        "expected": "replacement",
+        "key": "A",
+        "route": "reuse"
+      }
+    ],
+    "schedule": "UDIRSPTB"
+  },
+  {
+    "arm": "frozen",
+    "failures": [
+      {
+        "actual": null,
+        "at": 5,
+        "expected": "replacement",
+        "key": "A",
+        "route": "reuse"
+      },
+      {
+        "actual": null,
+        "at": 6,
+        "expected": "replacement",
+        "key": "A",
+        "route": "reuse"
+      }
+    ],
+    "schedule": "UDSIPRTB"
+  },
+  {
+    "arm": "frozen",
+    "failures": [
+      {
+        "actual": "initial",
+        "at": 4,
+        "expected": "replacement",
+        "key": "A",
+        "route": "reuse"
+      },
+      {
+        "actual": null,
+        "at": 6,
+        "expected": "replacement",
+        "key": "A",
+        "route": "reuse"
+      }
+    ],
+    "schedule": "UDSIRPTB"
+  },
+  {
+    "arm": "frozen",
+    "failures": [
+      {
+        "actual": null,
+        "at": 5,
+        "expected": "replacement",
+        "key": "A",
+        "route": "reuse"
+      },
+      {
+        "actual": null,
+        "at": 6,
+        "expected": "replacement",
+        "key": "A",
+        "route": "reuse"
+      }
+    ],
+    "schedule": "UDSPIRTB"
+  },
+  {
+    "arm": "frozen",
+    "failures": [
+      {
+        "actual": null,
+        "at": 6,
+        "expected": "replacement",
+        "key": "A",
+        "route": "reuse"
+      }
+    ],
+    "schedule": "UDSPRITB"
+  },
+  {
+    "arm": "frozen",
+    "failures": [
+      {
+        "actual": "initial",
+        "at": 3,
+        "expected": null,
+        "key": "A",
+        "route": "reuse"
+      },
+      {
+        "actual": null,
+        "at": 6,
+        "expected": "replacement",
+        "key": "A",
+        "route": "reuse"
+      }
+    ],
+    "schedule": "UDSRIPTB"
+  },
+  {
+    "arm": "frozen",
+    "failures": [
+      {
+        "actual": "initial",
+        "at": 3,
+        "expected": null,
+        "key": "A",
+        "route": "reuse"
+      },
+      {
+        "actual": null,
+        "at": 6,
+        "expected": "replacement",
+        "key": "A",
+        "route": "reuse"
+      }
+    ],
+    "schedule": "UDSRPITB"
+  },
+  {
+    "arm": "frozen",
+    "failures": [
+      {
+        "actual": "initial",
+        "at": 2,
+        "expected": null,
+        "key": "A",
+        "route": "reuse"
+      }
+    ],
+    "schedule": "UDRISPTB"
+  },
+  {
+    "arm": "frozen",
+    "failures": [
+      {
+        "actual": "initial",
+        "at": 2,
+        "expected": null,
+        "key": "A",
+        "route": "reuse"
+      },
+      {
+        "actual": null,
+        "at": 6,
+        "expected": "replacement",
+        "key": "A",
+        "route": "reuse"
+      }
+    ],
+    "schedule": "UDRSIPTB"
+  },
+  {
+    "arm": "frozen",
+    "failures": [
+      {
+        "actual": "initial",
+        "at": 2,
+        "expected": null,
+        "key": "A",
+        "route": "reuse"
+      },
+      {
+        "actual": null,
+        "at": 6,
+        "expected": "replacement",
+        "key": "A",
+        "route": "reuse"
+      }
+    ],
+    "schedule": "UDRSPITB"
+  },
+  {
+    "arm": "frozen",
+    "failures": [
+      {
+        "actual": "updated",
+        "at": 5,
+        "expected": "replacement",
+        "key": "A",
+        "route": "reuse"
+      },
+      {
+        "actual": "updated",
+        "at": 6,
+        "expected": "replacement",
+        "key": "A",
+        "route": "reuse"
+      }
+    ],
+    "schedule": "USDIPRTB"
+  },
+  {
+    "arm": "frozen",
+    "failures": [
+      {
+        "actual": "initial",
+        "at": 4,
+        "expected": "replacement",
+        "key": "A",
+        "route": "reuse"
+      },
+      {
+        "actual": "updated",
+        "at": 6,
+        "expected": "replacement",
+        "key": "A",
+        "route": "reuse"
+      }
+    ],
+    "schedule": "USDIRPTB"
+  },
+  {
+    "arm": "frozen",
+    "failures": [
+      {
+        "actual": "updated",
+        "at": 5,
+        "expected": "replacement",
+        "key": "A",
+        "route": "reuse"
+      },
+      {
+        "actual": "updated",
+        "at": 6,
+        "expected": "replacement",
+        "key": "A",
+        "route": "reuse"
+      }
+    ],
+    "schedule": "USDPIRTB"
+  },
+  {
+    "arm": "frozen",
+    "failures": [
+      {
+        "actual": "updated",
+        "at": 4,
+        "expected": null,
+        "key": "A",
+        "route": "reuse"
+      },
+      {
+        "actual": "updated",
+        "at": 6,
+        "expected": "replacement",
+        "key": "A",
+        "route": "reuse"
+      }
+    ],
+    "schedule": "USDPRITB"
+  },
+  {
+    "arm": "frozen",
+    "failures": [
+      {
+        "actual": "initial",
+        "at": 3,
+        "expected": null,
+        "key": "A",
+        "route": "reuse"
+      },
+      {
+        "actual": "updated",
+        "at": 6,
+        "expected": "replacement",
+        "key": "A",
+        "route": "reuse"
+      }
+    ],
+    "schedule": "USDRIPTB"
+  },
+  {
+    "arm": "frozen",
+    "failures": [
+      {
+        "actual": "initial",
+        "at": 3,
+        "expected": null,
+        "key": "A",
+        "route": "reuse"
+      },
+      {
+        "actual": "updated",
+        "at": 6,
+        "expected": "replacement",
+        "key": "A",
+        "route": "reuse"
+      }
+    ],
+    "schedule": "USDRPITB"
+  },
+  {
+    "arm": "frozen",
+    "failures": [
+      {
+        "actual": "updated",
+        "at": 5,
+        "expected": "replacement",
+        "key": "A",
+        "route": "reuse"
+      },
+      {
+        "actual": "updated",
+        "at": 6,
+        "expected": "replacement",
+        "key": "A",
+        "route": "reuse"
+      }
+    ],
+    "schedule": "USPDIRTB"
+  },
+  {
+    "arm": "frozen",
+    "failures": [
+      {
+        "actual": "updated",
+        "at": 4,
+        "expected": null,
+        "key": "A",
+        "route": "reuse"
+      },
+      {
+        "actual": "updated",
+        "at": 6,
+        "expected": "replacement",
+        "key": "A",
+        "route": "reuse"
+      }
+    ],
+    "schedule": "USPDRITB"
+  },
+  {
+    "arm": "frozen",
+    "failures": [
+      {
+        "actual": "updated",
+        "at": 6,
+        "expected": "replacement",
+        "key": "A",
+        "route": "reuse"
+      }
+    ],
+    "schedule": "USPRDITB"
+  },
+  {
+    "arm": "frozen",
+    "failures": [
+      {
+        "actual": "initial",
+        "at": 2,
+        "expected": "updated",
+        "key": "A",
+        "route": "reuse"
+      },
+      {
+        "actual": "updated",
+        "at": 6,
+        "expected": "replacement",
+        "key": "A",
+        "route": "reuse"
+      }
+    ],
+    "schedule": "USRDIPTB"
+  },
+  {
+    "arm": "frozen",
+    "failures": [
+      {
+        "actual": "initial",
+        "at": 2,
+        "expected": "updated",
+        "key": "A",
+        "route": "reuse"
+      },
+      {
+        "actual": "updated",
+        "at": 6,
+        "expected": "replacement",
+        "key": "A",
+        "route": "reuse"
+      }
+    ],
+    "schedule": "USRDPITB"
+  },
+  {
+    "arm": "frozen",
+    "failures": [
+      {
+        "actual": "initial",
+        "at": 2,
+        "expected": "updated",
+        "key": "A",
+        "route": "reuse"
+      },
+      {
+        "actual": "updated",
+        "at": 6,
+        "expected": "replacement",
+        "key": "A",
+        "route": "reuse"
+      }
+    ],
+    "schedule": "USRPDITB"
+  },
+  {
+    "arm": "frozen",
+    "failures": [
+      {
+        "actual": "initial",
+        "at": 1,
+        "expected": "updated",
+        "key": "A",
+        "route": "reuse"
+      }
+    ],
+    "schedule": "URDISPTB"
+  },
+  {
+    "arm": "frozen",
+    "failures": [
+      {
+        "actual": "initial",
+        "at": 1,
+        "expected": "updated",
+        "key": "A",
+        "route": "reuse"
+      },
+      {
+        "actual": null,
+        "at": 6,
+        "expected": "replacement",
+        "key": "A",
+        "route": "reuse"
+      }
+    ],
+    "schedule": "URDSIPTB"
+  },
+  {
+    "arm": "frozen",
+    "failures": [
+      {
+        "actual": "initial",
+        "at": 1,
+        "expected": "updated",
+        "key": "A",
+        "route": "reuse"
+      },
+      {
+        "actual": null,
+        "at": 6,
+        "expected": "replacement",
+        "key": "A",
+        "route": "reuse"
+      }
+    ],
+    "schedule": "URDSPITB"
+  },
+  {
+    "arm": "frozen",
+    "failures": [
+      {
+        "actual": "initial",
+        "at": 1,
+        "expected": "updated",
+        "key": "A",
+        "route": "reuse"
+      },
+      {
+        "actual": "updated",
+        "at": 6,
+        "expected": "replacement",
+        "key": "A",
+        "route": "reuse"
+      }
+    ],
+    "schedule": "URSDIPTB"
+  },
+  {
+    "arm": "frozen",
+    "failures": [
+      {
+        "actual": "initial",
+        "at": 1,
+        "expected": "updated",
+        "key": "A",
+        "route": "reuse"
+      },
+      {
+        "actual": "updated",
+        "at": 6,
+        "expected": "replacement",
+        "key": "A",
+        "route": "reuse"
+      }
+    ],
+    "schedule": "URSDPITB"
+  },
+  {
+    "arm": "frozen",
+    "failures": [
+      {
+        "actual": "initial",
+        "at": 1,
+        "expected": "updated",
+        "key": "A",
+        "route": "reuse"
+      },
+      {
+        "actual": "updated",
+        "at": 6,
+        "expected": "replacement",
+        "key": "A",
+        "route": "reuse"
+      }
+    ],
+    "schedule": "URSPDITB"
+  },
+  {
+    "arm": "frozen",
+    "failures": [
+      {
+        "actual": "initial",
+        "at": 5,
+        "expected": "replacement",
+        "key": "A",
+        "route": "reuse"
+      },
+      {
+        "actual": "initial",
+        "at": 6,
+        "expected": "replacement",
+        "key": "A",
+        "route": "reuse"
+      }
+    ],
+    "schedule": "SUDIPRTB"
+  },
+  {
+    "arm": "frozen",
+    "failures": [
+      {
+        "actual": "initial",
+        "at": 4,
+        "expected": "replacement",
+        "key": "A",
+        "route": "reuse"
+      },
+      {
+        "actual": "initial",
+        "at": 6,
+        "expected": "replacement",
+        "key": "A",
+        "route": "reuse"
+      }
+    ],
+    "schedule": "SUDIRPTB"
+  },
+  {
+    "arm": "frozen",
+    "failures": [
+      {
+        "actual": "initial",
+        "at": 5,
+        "expected": "replacement",
+        "key": "A",
+        "route": "reuse"
+      },
+      {
+        "actual": "initial",
+        "at": 6,
+        "expected": "replacement",
+        "key": "A",
+        "route": "reuse"
+      }
+    ],
+    "schedule": "SUDPIRTB"
+  },
+  {
+    "arm": "frozen",
+    "failures": [
+      {
+        "actual": "initial",
+        "at": 4,
+        "expected": null,
+        "key": "A",
+        "route": "reuse"
+      },
+      {
+        "actual": "initial",
+        "at": 6,
+        "expected": "replacement",
+        "key": "A",
+        "route": "reuse"
+      }
+    ],
+    "schedule": "SUDPRITB"
+  },
+  {
+    "arm": "frozen",
+    "failures": [
+      {
+        "actual": "initial",
+        "at": 3,
+        "expected": null,
+        "key": "A",
+        "route": "reuse"
+      },
+      {
+        "actual": "initial",
+        "at": 6,
+        "expected": "replacement",
+        "key": "A",
+        "route": "reuse"
+      }
+    ],
+    "schedule": "SUDRIPTB"
+  },
+  {
+    "arm": "frozen",
+    "failures": [
+      {
+        "actual": "initial",
+        "at": 3,
+        "expected": null,
+        "key": "A",
+        "route": "reuse"
+      },
+      {
+        "actual": "initial",
+        "at": 6,
+        "expected": "replacement",
+        "key": "A",
+        "route": "reuse"
+      }
+    ],
+    "schedule": "SUDRPITB"
+  },
+  {
+    "arm": "frozen",
+    "failures": [
+      {
+        "actual": "initial",
+        "at": 5,
+        "expected": "replacement",
+        "key": "A",
+        "route": "reuse"
+      },
+      {
+        "actual": "initial",
+        "at": 6,
+        "expected": "replacement",
+        "key": "A",
+        "route": "reuse"
+      }
+    ],
+    "schedule": "SUPDIRTB"
+  },
+  {
+    "arm": "frozen",
+    "failures": [
+      {
+        "actual": "initial",
+        "at": 4,
+        "expected": null,
+        "key": "A",
+        "route": "reuse"
+      },
+      {
+        "actual": "initial",
+        "at": 6,
+        "expected": "replacement",
+        "key": "A",
+        "route": "reuse"
+      }
+    ],
+    "schedule": "SUPDRITB"
+  },
+  {
+    "arm": "frozen",
+    "failures": [
+      {
+        "actual": "initial",
+        "at": 3,
+        "expected": "updated",
+        "key": "A",
+        "route": "reuse"
+      },
+      {
+        "actual": "initial",
+        "at": 6,
+        "expected": "replacement",
+        "key": "A",
+        "route": "reuse"
+      }
+    ],
+    "schedule": "SUPRDITB"
+  },
+  {
+    "arm": "frozen",
+    "failures": [
+      {
+        "actual": "initial",
+        "at": 2,
+        "expected": "updated",
+        "key": "A",
+        "route": "reuse"
+      },
+      {
+        "actual": "initial",
+        "at": 6,
+        "expected": "replacement",
+        "key": "A",
+        "route": "reuse"
+      }
+    ],
+    "schedule": "SURDIPTB"
+  },
+  {
+    "arm": "frozen",
+    "failures": [
+      {
+        "actual": "initial",
+        "at": 2,
+        "expected": "updated",
+        "key": "A",
+        "route": "reuse"
+      },
+      {
+        "actual": "initial",
+        "at": 6,
+        "expected": "replacement",
+        "key": "A",
+        "route": "reuse"
+      }
+    ],
+    "schedule": "SURDPITB"
+  },
+  {
+    "arm": "frozen",
+    "failures": [
+      {
+        "actual": "initial",
+        "at": 2,
+        "expected": "updated",
+        "key": "A",
+        "route": "reuse"
+      },
+      {
+        "actual": "initial",
+        "at": 6,
+        "expected": "replacement",
+        "key": "A",
+        "route": "reuse"
+      }
+    ],
+    "schedule": "SURPDITB"
+  },
+  {
+    "arm": "frozen",
+    "failures": [
+      {
+        "actual": "initial",
+        "at": 5,
+        "expected": "replacement",
+        "key": "A",
+        "route": "reuse"
+      },
+      {
+        "actual": "initial",
+        "at": 6,
+        "expected": "replacement",
+        "key": "A",
+        "route": "reuse"
+      }
+    ],
+    "schedule": "SPUDIRTB"
+  },
+  {
+    "arm": "frozen",
+    "failures": [
+      {
+        "actual": "initial",
+        "at": 4,
+        "expected": null,
+        "key": "A",
+        "route": "reuse"
+      },
+      {
+        "actual": "initial",
+        "at": 6,
+        "expected": "replacement",
+        "key": "A",
+        "route": "reuse"
+      }
+    ],
+    "schedule": "SPUDRITB"
+  },
+  {
+    "arm": "frozen",
+    "failures": [
+      {
+        "actual": "initial",
+        "at": 3,
+        "expected": "updated",
+        "key": "A",
+        "route": "reuse"
+      },
+      {
+        "actual": "initial",
+        "at": 6,
+        "expected": "replacement",
+        "key": "A",
+        "route": "reuse"
+      }
+    ],
+    "schedule": "SPURDITB"
+  },
+  {
+    "arm": "frozen",
+    "failures": [
+      {
+        "actual": "initial",
+        "at": 6,
+        "expected": "replacement",
+        "key": "A",
+        "route": "reuse"
+      }
+    ],
+    "schedule": "SPRUDITB"
+  },
+  {
+    "arm": "frozen",
+    "failures": [
+      {
+        "actual": "initial",
+        "at": 6,
+        "expected": "replacement",
+        "key": "A",
+        "route": "reuse"
+      }
+    ],
+    "schedule": "SRUDIPTB"
+  },
+  {
+    "arm": "frozen",
+    "failures": [
+      {
+        "actual": "initial",
+        "at": 6,
+        "expected": "replacement",
+        "key": "A",
+        "route": "reuse"
+      }
+    ],
+    "schedule": "SRUDPITB"
+  },
+  {
+    "arm": "frozen",
+    "failures": [
+      {
+        "actual": "initial",
+        "at": 6,
+        "expected": "replacement",
+        "key": "A",
+        "route": "reuse"
+      }
+    ],
+    "schedule": "SRUPDITB"
+  },
+  {
+    "arm": "frozen",
+    "failures": [
+      {
+        "actual": "initial",
+        "at": 6,
+        "expected": "replacement",
+        "key": "A",
+        "route": "reuse"
+      }
+    ],
+    "schedule": "SRPUDITB"
+  },
+  {
+    "arm": "frozen",
+    "failures": [
+      {
+        "actual": null,
+        "at": 6,
+        "expected": "replacement",
+        "key": "A",
+        "route": "reuse"
+      }
+    ],
+    "schedule": "RUDSIPTB"
+  },
+  {
+    "arm": "frozen",
+    "failures": [
+      {
+        "actual": null,
+        "at": 6,
+        "expected": "replacement",
+        "key": "A",
+        "route": "reuse"
+      }
+    ],
+    "schedule": "RUDSPITB"
+  },
+  {
+    "arm": "frozen",
+    "failures": [
+      {
+        "actual": "updated",
+        "at": 6,
+        "expected": "replacement",
+        "key": "A",
+        "route": "reuse"
+      }
+    ],
+    "schedule": "RUSDIPTB"
+  },
+  {
+    "arm": "frozen",
+    "failures": [
+      {
+        "actual": "updated",
+        "at": 6,
+        "expected": "replacement",
+        "key": "A",
+        "route": "reuse"
+      }
+    ],
+    "schedule": "RUSDPITB"
+  },
+  {
+    "arm": "frozen",
+    "failures": [
+      {
+        "actual": "updated",
+        "at": 6,
+        "expected": "replacement",
+        "key": "A",
+        "route": "reuse"
+      }
+    ],
+    "schedule": "RUSPDITB"
+  },
+  {
+    "arm": "frozen",
+    "failures": [
+      {
+        "actual": "initial",
+        "at": 6,
+        "expected": "replacement",
+        "key": "A",
+        "route": "reuse"
+      }
+    ],
+    "schedule": "RSUDIPTB"
+  },
+  {
+    "arm": "frozen",
+    "failures": [
+      {
+        "actual": "initial",
+        "at": 6,
+        "expected": "replacement",
+        "key": "A",
+        "route": "reuse"
+      }
+    ],
+    "schedule": "RSUDPITB"
+  },
+  {
+    "arm": "frozen",
+    "failures": [
+      {
+        "actual": "initial",
+        "at": 6,
+        "expected": "replacement",
+        "key": "A",
+        "route": "reuse"
+      }
+    ],
+    "schedule": "RSUPDITB"
+  },
+  {
+    "arm": "frozen",
+    "failures": [
+      {
+        "actual": "initial",
+        "at": 6,
+        "expected": "replacement",
+        "key": "A",
+        "route": "reuse"
+      }
+    ],
+    "schedule": "RSPUDITB"
+  },
+  {
+    "arm": "retag",
+    "failures": [
+      {
+        "actual": null,
+        "at": 5,
+        "expected": "replacement",
+        "key": "A",
+        "route": "reuse"
+      },
+      {
+        "actual": null,
+        "at": 6,
+        "expected": "replacement",
+        "key": "A",
+        "route": "reuse"
+      }
+    ],
+    "schedule": "UDSIPRTB"
+  },
+  {
+    "arm": "retag",
+    "failures": [
+      {
+        "actual": null,
+        "at": 6,
+        "expected": "replacement",
+        "key": "A",
+        "route": "reuse"
+      }
+    ],
+    "schedule": "UDSIRPTB"
+  },
+  {
+    "arm": "retag",
+    "failures": [
+      {
+        "actual": null,
+        "at": 6,
+        "expected": "replacement",
+        "key": "A",
+        "route": "reuse"
+      }
+    ],
+    "schedule": "UDSRIPTB"
+  },
+  {
+    "arm": "retag",
+    "failures": [
+      {
+        "actual": null,
+        "at": 6,
+        "expected": "replacement",
+        "key": "A",
+        "route": "reuse"
+      }
+    ],
+    "schedule": "UDRSIPTB"
+  },
+  {
+    "arm": "retag",
+    "failures": [
+      {
+        "actual": "updated",
+        "at": 5,
+        "expected": "replacement",
+        "key": "A",
+        "route": "reuse"
+      },
+      {
+        "actual": "updated",
+        "at": 6,
+        "expected": "replacement",
+        "key": "A",
+        "route": "reuse"
+      }
+    ],
+    "schedule": "USDIPRTB"
+  },
+  {
+    "arm": "retag",
+    "failures": [
+      {
+        "actual": "updated",
+        "at": 6,
+        "expected": "replacement",
+        "key": "A",
+        "route": "reuse"
+      }
+    ],
+    "schedule": "USDIRPTB"
+  },
+  {
+    "arm": "retag",
+    "failures": [
+      {
+        "actual": "updated",
+        "at": 4,
+        "expected": null,
+        "key": "A",
+        "route": "reuse"
+      }
+    ],
+    "schedule": "USDPRITB"
+  },
+  {
+    "arm": "retag",
+    "failures": [
+      {
+        "actual": "updated",
+        "at": 6,
+        "expected": "replacement",
+        "key": "A",
+        "route": "reuse"
+      }
+    ],
+    "schedule": "USDRIPTB"
+  },
+  {
+    "arm": "retag",
+    "failures": [
+      {
+        "actual": "updated",
+        "at": 6,
+        "expected": "replacement",
+        "key": "A",
+        "route": "reuse"
+      }
+    ],
+    "schedule": "USRDIPTB"
+  },
+  {
+    "arm": "retag",
+    "failures": [
+      {
+        "actual": null,
+        "at": 6,
+        "expected": "replacement",
+        "key": "A",
+        "route": "reuse"
+      }
+    ],
+    "schedule": "URDSIPTB"
+  },
+  {
+    "arm": "retag",
+    "failures": [
+      {
+        "actual": "updated",
+        "at": 6,
+        "expected": "replacement",
+        "key": "A",
+        "route": "reuse"
+      }
+    ],
+    "schedule": "URSDIPTB"
+  },
+  {
+    "arm": "retag",
+    "failures": [
+      {
+        "actual": "initial",
+        "at": 5,
+        "expected": "replacement",
+        "key": "A",
+        "route": "reuse"
+      },
+      {
+        "actual": "initial",
+        "at": 6,
+        "expected": "replacement",
+        "key": "A",
+        "route": "reuse"
+      }
+    ],
+    "schedule": "SUDIPRTB"
+  },
+  {
+    "arm": "retag",
+    "failures": [
+      {
+        "actual": "initial",
+        "at": 6,
+        "expected": "replacement",
+        "key": "A",
+        "route": "reuse"
+      }
+    ],
+    "schedule": "SUDIRPTB"
+  },
+  {
+    "arm": "retag",
+    "failures": [
+      {
+        "actual": "initial",
+        "at": 4,
+        "expected": null,
+        "key": "A",
+        "route": "reuse"
+      }
+    ],
+    "schedule": "SUDPRITB"
+  },
+  {
+    "arm": "retag",
+    "failures": [
+      {
+        "actual": "initial",
+        "at": 6,
+        "expected": "replacement",
+        "key": "A",
+        "route": "reuse"
+      }
+    ],
+    "schedule": "SUDRIPTB"
+  },
+  {
+    "arm": "retag",
+    "failures": [
+      {
+        "actual": "initial",
+        "at": 3,
+        "expected": "updated",
+        "key": "A",
+        "route": "reuse"
+      }
+    ],
+    "schedule": "SUPRDITB"
+  },
+  {
+    "arm": "retag",
+    "failures": [
+      {
+        "actual": "initial",
+        "at": 6,
+        "expected": "replacement",
+        "key": "A",
+        "route": "reuse"
+      }
+    ],
+    "schedule": "SURDIPTB"
+  },
+  {
+    "arm": "retag",
+    "failures": [
+      {
+        "actual": "initial",
+        "at": 6,
+        "expected": "replacement",
+        "key": "A",
+        "route": "reuse"
+      }
+    ],
+    "schedule": "SRUDIPTB"
+  },
+  {
+    "arm": "retag",
+    "failures": [
+      {
+        "actual": null,
+        "at": 6,
+        "expected": "replacement",
+        "key": "A",
+        "route": "reuse"
+      }
+    ],
+    "schedule": "RUDSIPTB"
+  },
+  {
+    "arm": "retag",
+    "failures": [
+      {
+        "actual": "updated",
+        "at": 6,
+        "expected": "replacement",
+        "key": "A",
+        "route": "reuse"
+      }
+    ],
+    "schedule": "RUSDIPTB"
+  },
+  {
+    "arm": "retag",
+    "failures": [
+      {
+        "actual": "initial",
+        "at": 6,
+        "expected": "replacement",
+        "key": "A",
+        "route": "reuse"
+      }
+    ],
+    "schedule": "RSUDIPTB"
+  }
+]

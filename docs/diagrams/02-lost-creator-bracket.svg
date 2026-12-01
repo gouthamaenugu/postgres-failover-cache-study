@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="638" viewBox="0 0 1040 638" role="img" aria-labelledby="title description" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif">
+<title id="title">The creator commits beyond the promotion cut</title>
+<desc id="description">P-&gt;&gt;S: Replay key 991 insert ending at 50,351,680. R-&gt;&gt;P: Read L = 50,356,272. R-&gt;&gt;S: Isolate at C = L while creator is still open. P-&gt;&gt;P: Creator commits at 50,356,312 beyond C. R-&gt;&gt;P: Capture source-visible with raw xmax = 0. P--&gt;&gt;R: Upper sample U = 50,356,312. S-&gt;&gt;S: Promote at C and return an empty result</desc>
+<rect x="0" y="0" width="1040" height="638" rx="0" fill="#ffffff" stroke="none"/>
+<text x="42" y="48" text-anchor="start" font-size="29" font-weight="700" fill="#1e293b">The creator commits beyond the promotion cut</text>
+<path d="M 148 140 V 608" stroke="#cbd5e1" stroke-dasharray="5 6"/>
+<path d="M 520 140 V 608" stroke="#cbd5e1" stroke-dasharray="5 6"/>
+<path d="M 892 140 V 608" stroke="#cbd5e1" stroke-dasharray="5 6"/>
+<rect x="42" y="76" width="212" height="64" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="148" y="114.0" text-anchor="middle" font-size="17" font-weight="600" fill="#1e293b">Old primary</text>
+<rect x="414" y="76" width="212" height="64" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="520" y="114.0" text-anchor="middle" font-size="17" font-weight="600" fill="#1e293b">Source capture</text>
+<rect x="786" y="76" width="212" height="64" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="892" y="114.0" text-anchor="middle" font-size="17" font-weight="600" fill="#1e293b">Standby then winner</text>
+<rect x="162" y="163" width="716" height="26" rx="0" fill="#ffffff" stroke="none"/>
+<text x="520.0" y="180" text-anchor="middle" font-size="17" font-weight="500" fill="#1e293b">Replay key 991 insert ending at 50,351,680</text>
+<path d="M 148 201 H 892" fill="none" stroke="#1e293b" stroke-width="2"/>
+<path d="M 892 201 L 881 196 V 206 Z" fill="#1e293b"/>
+<rect x="162" y="223" width="344" height="26" rx="0" fill="#ffffff" stroke="none"/>
+<text x="334.0" y="240" text-anchor="middle" font-size="17" font-weight="500" fill="#1e293b">Read L = 50,356,272</text>
+<path d="M 520 261 H 148" fill="none" stroke="#1e293b" stroke-width="2"/>
+<path d="M 148 261 L 159 256 V 266 Z" fill="#1e293b"/>
+<rect x="534" y="283" width="344" height="49" rx="0" fill="#ffffff" stroke="none"/>
+<text x="706.0" y="300" text-anchor="middle" font-size="17" font-weight="500" fill="#1e293b">Isolate at C = L while creator is still</text>
+<text x="706.0" y="323" text-anchor="middle" font-size="17" font-weight="500" fill="#1e293b">open</text>
+<path d="M 520 344 H 892" fill="none" stroke="#1e293b" stroke-width="2"/>
+<path d="M 892 344 L 881 339 V 349 Z" fill="#1e293b"/>
+<path d="M 148 374 h 32 v 30 H 148" fill="none" stroke="#1e293b" stroke-width="2"/>
+<path d="M 148 404 L 159 399 V 409 Z" fill="#1e293b"/>
+<text x="193" y="383.5" text-anchor="start" font-size="17" font-weight="500" fill="#1e293b">Creator commits at 50,356,312</text>
+<text x="193" y="406.5" text-anchor="start" font-size="17" font-weight="500" fill="#1e293b">beyond C</text>
+<rect x="162" y="434" width="344" height="26" rx="0" fill="#ffffff" stroke="none"/>
+<text x="334.0" y="451" text-anchor="middle" font-size="17" font-weight="500" fill="#1e293b">Capture source-visible with raw xmax = 0</text>
+<path d="M 520 472 H 148" fill="none" stroke="#1e293b" stroke-width="2"/>
+<path d="M 148 472 L 159 467 V 477 Z" fill="#1e293b"/>
+<rect x="162" y="494" width="344" height="26" rx="0" fill="#ffffff" stroke="none"/>
+<text x="334.0" y="511" text-anchor="middle" font-size="17" font-weight="500" fill="#1e293b">Upper sample U = 50,356,312</text>
+<path d="M 148 532 H 520" fill="none" stroke="#1e293b" stroke-width="2" stroke-dasharray="6 5"/>
+<path d="M 520 532 L 509 527 V 537 Z" fill="#1e293b"/>
+<path d="M 892 562 h -32 v 30 H 892" fill="none" stroke="#1e293b" stroke-width="2"/>
+<path d="M 892 592 L 881 587 V 597 Z" fill="#1e293b"/>
+<text x="847" y="571.5" text-anchor="end" font-size="17" font-weight="500" fill="#1e293b">Promote at C and return an empty</text>
+<text x="847" y="594.5" text-anchor="end" font-size="17" font-weight="500" fill="#1e293b">result</text>
+</svg>

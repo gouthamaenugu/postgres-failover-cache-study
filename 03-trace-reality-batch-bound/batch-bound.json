@@ -1,0 +1,13 @@
+{
+  "read_batches": 2500,
+  "warm_candidates": 2048,
+  "exclusive_unseeded_never_written_keys": 11518,
+  "batches_requiring_winner_sql": 2466,
+  "max_removable_batches": 34,
+  "observed_foreground_payload_queries": {
+    "bulk": 2498,
+    "empty": 2498,
+    "geode": 2498,
+    "sql": 2500
+  }
+}

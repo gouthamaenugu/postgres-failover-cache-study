@@ -1,0 +1,1676 @@
+{
+  "cases": [
+    {
+      "operation": "update",
+      "outcome": "COMMIT",
+      "control_write_rows": 0,
+      "plans": {
+        "gated": {
+          "Node Type": "Index Scan",
+          "Parallel Aware": false,
+          "Async Capable": false,
+          "Scan Direction": "Forward",
+          "Index Name": "items_pkey",
+          "Relation Name": "items",
+          "Schema": "update_commit",
+          "Alias": "items",
+          "Disabled": false,
+          "Output": [
+            "id",
+            "value",
+            "(ctid)::text",
+            "(xmin)::text",
+            "(xmax)::text"
+          ],
+          "Index Cond": "(items.id = '1'::smallint)",
+          "Filter": "await_projection(items.id)"
+        },
+        "plain": {
+          "Node Type": "Index Scan",
+          "Parallel Aware": false,
+          "Async Capable": false,
+          "Scan Direction": "Forward",
+          "Index Name": "items_pkey",
+          "Relation Name": "items",
+          "Schema": "update_commit",
+          "Alias": "items",
+          "Disabled": false,
+          "Output": [
+            "id",
+            "value",
+            "(ctid)::text",
+            "(xmin)::text",
+            "(xmax)::text"
+          ],
+          "Index Cond": "(items.id = '1'::smallint)"
+        }
+      },
+      "original": {
+        "id": 1,
+        "value": "old",
+        "tid": "(0,1)",
+        "xmin": "757",
+        "raw": "0"
+      },
+      "control_before": {
+        "id": 2,
+        "value": "control",
+        "tid": "(1,1)",
+        "xmin": "757",
+        "raw": "0"
+      },
+      "start": "0/1800650",
+      "writer_xid": "759",
+      "other_locker_xid": "760",
+      "two_lockers": {
+        "lp": 1,
+        "flags": 1,
+        "byte_offset": 3656,
+        "xmin": "757",
+        "raw": "1",
+        "forward": "(0,1)",
+        "mask": 5010,
+        "mask2": 3,
+        "bits": [
+          "HEAP_HASVARWIDTH",
+          "HEAP_XMAX_KEYSHR_LOCK",
+          "HEAP_XMAX_LOCK_ONLY",
+          "HEAP_XMIN_COMMITTED",
+          "HEAP_XMIN_INVALID",
+          "HEAP_XMAX_IS_MULTI"
+        ],
+        "combined": [
+          "HEAP_XMIN_FROZEN"
+        ],
+        "members": [
+          [
+            "759",
+            "keysh"
+          ],
+          [
+            "760",
+            "keysh"
+          ]
+        ]
+      },
+      "lock_only_read": {
+        "id": 1,
+        "value": "old",
+        "tid": "(0,1)",
+        "xmin": "757",
+        "raw": "1"
+      },
+      "upgrade": {
+        "lp": 1,
+        "flags": 1,
+        "byte_offset": 3656,
+        "xmin": "757",
+        "raw": "2",
+        "forward": "(0,1)",
+        "mask": 5058,
+        "mask2": 3,
+        "bits": [
+          "HEAP_HASVARWIDTH",
+          "HEAP_XMAX_EXCL_LOCK",
+          "HEAP_XMAX_LOCK_ONLY",
+          "HEAP_XMIN_COMMITTED",
+          "HEAP_XMIN_INVALID",
+          "HEAP_XMAX_IS_MULTI"
+        ],
+        "combined": [
+          "HEAP_XMIN_FROZEN"
+        ],
+        "members": [
+          [
+            "759",
+            "fornokeyupd"
+          ],
+          [
+            "759",
+            "keysh"
+          ],
+          [
+            "760",
+            "keysh"
+          ]
+        ]
+      },
+      "L": "0/1801B38",
+      "pending_read": {
+        "id": 1,
+        "value": "old",
+        "tid": "(0,1)",
+        "xmin": "757",
+        "raw": "3"
+      },
+      "U": "0/1801B38",
+      "pending_header": {
+        "lp": 1,
+        "flags": 1,
+        "byte_offset": 3656,
+        "xmin": "757",
+        "raw": "3",
+        "forward": "(2,1)",
+        "mask": 4930,
+        "mask2": 3,
+        "bits": [
+          "HEAP_HASVARWIDTH",
+          "HEAP_XMAX_EXCL_LOCK",
+          "HEAP_XMIN_COMMITTED",
+          "HEAP_XMIN_INVALID",
+          "HEAP_XMAX_IS_MULTI"
+        ],
+        "combined": [
+          "HEAP_XMIN_FROZEN"
+        ],
+        "members": [
+          [
+            "759",
+            "fornokeyupd"
+          ],
+          [
+            "759",
+            "keysh"
+          ],
+          [
+            "759",
+            "nokeyupd"
+          ],
+          [
+            "760",
+            "keysh"
+          ]
+        ]
+      },
+      "projection_wait": {
+        "waiter": 53142,
+        "holder": 53137,
+        "wait_type": "Lock",
+        "event": "advisory"
+      },
+      "pin_count": 1,
+      "extra_locker_xid": "761",
+      "expanded_header": {
+        "lp": 1,
+        "flags": 1,
+        "byte_offset": 3656,
+        "xmin": "757",
+        "raw": "5",
+        "forward": "(2,1)",
+        "mask": 4930,
+        "mask2": 3,
+        "bits": [
+          "HEAP_HASVARWIDTH",
+          "HEAP_XMAX_EXCL_LOCK",
+          "HEAP_XMIN_COMMITTED",
+          "HEAP_XMIN_INVALID",
+          "HEAP_XMAX_IS_MULTI"
+        ],
+        "combined": [
+          "HEAP_XMIN_FROZEN"
+        ],
+        "members": [
+          [
+            "759",
+            "fornokeyupd"
+          ],
+          [
+            "759",
+            "keysh"
+          ],
+          [
+            "759",
+            "nokeyupd"
+          ],
+          [
+            "760",
+            "keysh"
+          ],
+          [
+            "761",
+            "keysh"
+          ]
+        ]
+      },
+      "fresh_after_finish": {
+        "id": 1,
+        "value": "new",
+        "tid": "(2,1)",
+        "xmin": "759",
+        "raw": "4"
+      },
+      "header_while_pinned": {
+        "lp": 1,
+        "flags": 1,
+        "byte_offset": 3656,
+        "xmin": "757",
+        "raw": "5",
+        "forward": "(2,1)",
+        "mask": 4930,
+        "mask2": 3,
+        "bits": [
+          "HEAP_HASVARWIDTH",
+          "HEAP_XMAX_EXCL_LOCK",
+          "HEAP_XMIN_COMMITTED",
+          "HEAP_XMIN_INVALID",
+          "HEAP_XMAX_IS_MULTI"
+        ],
+        "combined": [
+          "HEAP_XMIN_FROZEN"
+        ],
+        "members": [
+          [
+            "759",
+            "fornokeyupd"
+          ],
+          [
+            "759",
+            "keysh"
+          ],
+          [
+            "759",
+            "nokeyupd"
+          ],
+          [
+            "760",
+            "keysh"
+          ],
+          [
+            "761",
+            "keysh"
+          ]
+        ]
+      },
+      "pinned_projection": {
+        "id": 1,
+        "value": "old",
+        "tid": "(0,1)",
+        "xmin": "757",
+        "raw": "5"
+      },
+      "control_after": {
+        "id": 2,
+        "value": "control",
+        "tid": "(1,1)",
+        "xmin": "757",
+        "raw": "0"
+      },
+      "end": "0/1801D58",
+      "wal": {
+        "heap": [
+          {
+            "start": "0/1800650",
+            "finish": "0/1800690",
+            "xid": "759",
+            "resource_manager": "Heap",
+            "record_type": "LOCK",
+            "block": 0,
+            "description": "xmax: 759, off: 1, infobits: [LOCK_ONLY, KEYSHR_LOCK], flags: 0x01"
+          },
+          {
+            "start": "0/18006F0",
+            "finish": "0/1800728",
+            "xid": "760",
+            "resource_manager": "Heap",
+            "record_type": "LOCK",
+            "block": 0,
+            "description": "xmax: 1, off: 1, infobits: [IS_MULTI, LOCK_ONLY, KEYSHR_LOCK], flags: 0x00"
+          },
+          {
+            "start": "0/1800848",
+            "finish": "0/1800880",
+            "xid": "759",
+            "resource_manager": "Heap",
+            "record_type": "LOCK",
+            "block": 0,
+            "description": "xmax: 2, off: 1, infobits: [IS_MULTI, LOCK_ONLY, EXCL_LOCK], flags: 0x00"
+          },
+          {
+            "start": "0/18008C8",
+            "finish": "0/1800900",
+            "xid": "759",
+            "resource_manager": "Heap",
+            "record_type": "LOCK",
+            "block": 0,
+            "description": "xmax: 2, off: 1, infobits: [IS_MULTI, LOCK_ONLY, EXCL_LOCK], flags: 0x00"
+          },
+          {
+            "start": "0/1800900",
+            "finish": "0/1801AF8",
+            "xid": "759",
+            "resource_manager": "Heap",
+            "record_type": "UPDATE+INIT",
+            "block": 2,
+            "description": "old_xmax: 3, old_off: 1, old_infobits: [IS_MULTI, EXCL_LOCK], flags: 0x01, new_xmax: 2, new_off: 1"
+          },
+          {
+            "start": "0/1800900",
+            "finish": "0/1801AF8",
+            "xid": "759",
+            "resource_manager": "Heap",
+            "record_type": "UPDATE+INIT",
+            "block": 0,
+            "description": "old_xmax: 3, old_off: 1, old_infobits: [IS_MULTI, EXCL_LOCK], flags: 0x01, new_xmax: 2, new_off: 1"
+          },
+          {
+            "start": "0/1801BB8",
+            "finish": "0/1801BF0",
+            "xid": "761",
+            "resource_manager": "Heap2",
+            "record_type": "LOCK_UPDATED",
+            "block": 2,
+            "description": "xmax: 4, off: 1, infobits: [IS_MULTI, LOCK_ONLY, EXCL_LOCK], flags: 0x00"
+          },
+          {
+            "start": "0/1801C40",
+            "finish": "0/1801C78",
+            "xid": "761",
+            "resource_manager": "Heap",
+            "record_type": "LOCK",
+            "block": 0,
+            "description": "xmax: 5, off: 1, infobits: [IS_MULTI, EXCL_LOCK], flags: 0x00"
+          }
+        ],
+        "xacts": [
+          {
+            "start": "0/1801C78",
+            "finish": "0/1801CA0",
+            "xid": "759",
+            "resource_manager": "Transaction",
+            "record_type": "COMMIT"
+          },
+          {
+            "start": "0/1801CA0",
+            "finish": "0/1801CC8",
+            "xid": "760",
+            "resource_manager": "Transaction",
+            "record_type": "COMMIT"
+          },
+          {
+            "start": "0/1801CC8",
+            "finish": "0/1801CF0",
+            "xid": "761",
+            "resource_manager": "Transaction",
+            "record_type": "COMMIT"
+          },
+          {
+            "start": "0/1801D30",
+            "finish": "0/1801D58",
+            "xid": "762",
+            "resource_manager": "Transaction",
+            "record_type": "COMMIT"
+          }
+        ]
+      }
+    },
+    {
+      "operation": "update",
+      "outcome": "ROLLBACK",
+      "control_write_rows": 0,
+      "plans": {
+        "gated": {
+          "Node Type": "Index Scan",
+          "Parallel Aware": false,
+          "Async Capable": false,
+          "Scan Direction": "Forward",
+          "Index Name": "items_pkey",
+          "Relation Name": "items",
+          "Schema": "update_rollback",
+          "Alias": "items",
+          "Disabled": false,
+          "Output": [
+            "id",
+            "value",
+            "(ctid)::text",
+            "(xmin)::text",
+            "(xmax)::text"
+          ],
+          "Index Cond": "(items.id = '1'::smallint)",
+          "Filter": "await_projection(items.id)"
+        },
+        "plain": {
+          "Node Type": "Index Scan",
+          "Parallel Aware": false,
+          "Async Capable": false,
+          "Scan Direction": "Forward",
+          "Index Name": "items_pkey",
+          "Relation Name": "items",
+          "Schema": "update_rollback",
+          "Alias": "items",
+          "Disabled": false,
+          "Output": [
+            "id",
+            "value",
+            "(ctid)::text",
+            "(xmin)::text",
+            "(xmax)::text"
+          ],
+          "Index Cond": "(items.id = '1'::smallint)"
+        }
+      },
+      "original": {
+        "id": 1,
+        "value": "old",
+        "tid": "(0,1)",
+        "xmin": "765",
+        "raw": "0"
+      },
+      "control_before": {
+        "id": 2,
+        "value": "control",
+        "tid": "(1,1)",
+        "xmin": "765",
+        "raw": "0"
+      },
+      "start": "0/181BDA8",
+      "writer_xid": "767",
+      "other_locker_xid": "768",
+      "two_lockers": {
+        "lp": 1,
+        "flags": 1,
+        "byte_offset": 3656,
+        "xmin": "765",
+        "raw": "6",
+        "forward": "(0,1)",
+        "mask": 5010,
+        "mask2": 3,
+        "bits": [
+          "HEAP_HASVARWIDTH",
+          "HEAP_XMAX_KEYSHR_LOCK",
+          "HEAP_XMAX_LOCK_ONLY",
+          "HEAP_XMIN_COMMITTED",
+          "HEAP_XMIN_INVALID",
+          "HEAP_XMAX_IS_MULTI"
+        ],
+        "combined": [
+          "HEAP_XMIN_FROZEN"
+        ],
+        "members": [
+          [
+            "767",
+            "keysh"
+          ],
+          [
+            "768",
+            "keysh"
+          ]
+        ]
+      },
+      "lock_only_read": {
+        "id": 1,
+        "value": "old",
+        "tid": "(0,1)",
+        "xmin": "765",
+        "raw": "6"
+      },
+      "upgrade": {
+        "lp": 1,
+        "flags": 1,
+        "byte_offset": 3656,
+        "xmin": "765",
+        "raw": "7",
+        "forward": "(0,1)",
+        "mask": 5058,
+        "mask2": 3,
+        "bits": [
+          "HEAP_HASVARWIDTH",
+          "HEAP_XMAX_EXCL_LOCK",
+          "HEAP_XMAX_LOCK_ONLY",
+          "HEAP_XMIN_COMMITTED",
+          "HEAP_XMIN_INVALID",
+          "HEAP_XMAX_IS_MULTI"
+        ],
+        "combined": [
+          "HEAP_XMIN_FROZEN"
+        ],
+        "members": [
+          [
+            "767",
+            "fornokeyupd"
+          ],
+          [
+            "767",
+            "keysh"
+          ],
+          [
+            "768",
+            "keysh"
+          ]
+        ]
+      },
+      "L": "0/181D1A0",
+      "pending_read": {
+        "id": 1,
+        "value": "old",
+        "tid": "(0,1)",
+        "xmin": "765",
+        "raw": "8"
+      },
+      "U": "0/181D1A0",
+      "pending_header": {
+        "lp": 1,
+        "flags": 1,
+        "byte_offset": 3656,
+        "xmin": "765",
+        "raw": "8",
+        "forward": "(2,1)",
+        "mask": 4930,
+        "mask2": 3,
+        "bits": [
+          "HEAP_HASVARWIDTH",
+          "HEAP_XMAX_EXCL_LOCK",
+          "HEAP_XMIN_COMMITTED",
+          "HEAP_XMIN_INVALID",
+          "HEAP_XMAX_IS_MULTI"
+        ],
+        "combined": [
+          "HEAP_XMIN_FROZEN"
+        ],
+        "members": [
+          [
+            "767",
+            "fornokeyupd"
+          ],
+          [
+            "767",
+            "keysh"
+          ],
+          [
+            "767",
+            "nokeyupd"
+          ],
+          [
+            "768",
+            "keysh"
+          ]
+        ]
+      },
+      "projection_wait": {
+        "waiter": 53148,
+        "holder": 53143,
+        "wait_type": "Lock",
+        "event": "advisory"
+      },
+      "pin_count": 1,
+      "extra_locker_xid": "769",
+      "expanded_header": {
+        "lp": 1,
+        "flags": 1,
+        "byte_offset": 3656,
+        "xmin": "765",
+        "raw": "10",
+        "forward": "(2,1)",
+        "mask": 4930,
+        "mask2": 3,
+        "bits": [
+          "HEAP_HASVARWIDTH",
+          "HEAP_XMAX_EXCL_LOCK",
+          "HEAP_XMIN_COMMITTED",
+          "HEAP_XMIN_INVALID",
+          "HEAP_XMAX_IS_MULTI"
+        ],
+        "combined": [
+          "HEAP_XMIN_FROZEN"
+        ],
+        "members": [
+          [
+            "767",
+            "fornokeyupd"
+          ],
+          [
+            "767",
+            "keysh"
+          ],
+          [
+            "767",
+            "nokeyupd"
+          ],
+          [
+            "768",
+            "keysh"
+          ],
+          [
+            "769",
+            "keysh"
+          ]
+        ]
+      },
+      "fresh_after_finish": {
+        "id": 1,
+        "value": "old",
+        "tid": "(0,1)",
+        "xmin": "765",
+        "raw": "10"
+      },
+      "header_while_pinned": {
+        "lp": 1,
+        "flags": 1,
+        "byte_offset": 3656,
+        "xmin": "765",
+        "raw": "10",
+        "forward": "(2,1)",
+        "mask": 4930,
+        "mask2": 3,
+        "bits": [
+          "HEAP_HASVARWIDTH",
+          "HEAP_XMAX_EXCL_LOCK",
+          "HEAP_XMIN_COMMITTED",
+          "HEAP_XMIN_INVALID",
+          "HEAP_XMAX_IS_MULTI"
+        ],
+        "combined": [
+          "HEAP_XMIN_FROZEN"
+        ],
+        "members": [
+          [
+            "767",
+            "fornokeyupd"
+          ],
+          [
+            "767",
+            "keysh"
+          ],
+          [
+            "767",
+            "nokeyupd"
+          ],
+          [
+            "768",
+            "keysh"
+          ],
+          [
+            "769",
+            "keysh"
+          ]
+        ]
+      },
+      "pinned_projection": {
+        "id": 1,
+        "value": "old",
+        "tid": "(0,1)",
+        "xmin": "765",
+        "raw": "10"
+      },
+      "control_after": {
+        "id": 2,
+        "value": "control",
+        "tid": "(1,1)",
+        "xmin": "765",
+        "raw": "0"
+      },
+      "end": "0/181D388",
+      "wal": {
+        "heap": [
+          {
+            "start": "0/181BDA8",
+            "finish": "0/181BDE8",
+            "xid": "767",
+            "resource_manager": "Heap",
+            "record_type": "LOCK",
+            "block": 0,
+            "description": "xmax: 767, off: 1, infobits: [LOCK_ONLY, KEYSHR_LOCK], flags: 0x01"
+          },
+          {
+            "start": "0/181BE20",
+            "finish": "0/181BE58",
+            "xid": "768",
+            "resource_manager": "Heap",
+            "record_type": "LOCK",
+            "block": 0,
+            "description": "xmax: 6, off: 1, infobits: [IS_MULTI, LOCK_ONLY, KEYSHR_LOCK], flags: 0x00"
+          },
+          {
+            "start": "0/181BE98",
+            "finish": "0/181BED0",
+            "xid": "767",
+            "resource_manager": "Heap",
+            "record_type": "LOCK",
+            "block": 0,
+            "description": "xmax: 7, off: 1, infobits: [IS_MULTI, LOCK_ONLY, EXCL_LOCK], flags: 0x00"
+          },
+          {
+            "start": "0/181BF18",
+            "finish": "0/181BF50",
+            "xid": "767",
+            "resource_manager": "Heap",
+            "record_type": "LOCK",
+            "block": 0,
+            "description": "xmax: 7, off: 1, infobits: [IS_MULTI, LOCK_ONLY, EXCL_LOCK], flags: 0x00"
+          },
+          {
+            "start": "0/181BF50",
+            "finish": "0/181D160",
+            "xid": "767",
+            "resource_manager": "Heap",
+            "record_type": "UPDATE+INIT",
+            "block": 2,
+            "description": "old_xmax: 8, old_off: 1, old_infobits: [IS_MULTI, EXCL_LOCK], flags: 0x01, new_xmax: 7, new_off: 1"
+          },
+          {
+            "start": "0/181BF50",
+            "finish": "0/181D160",
+            "xid": "767",
+            "resource_manager": "Heap",
+            "record_type": "UPDATE+INIT",
+            "block": 0,
+            "description": "old_xmax: 8, old_off: 1, old_infobits: [IS_MULTI, EXCL_LOCK], flags: 0x01, new_xmax: 7, new_off: 1"
+          },
+          {
+            "start": "0/181D1E8",
+            "finish": "0/181D220",
+            "xid": "769",
+            "resource_manager": "Heap2",
+            "record_type": "LOCK_UPDATED",
+            "block": 2,
+            "description": "xmax: 9, off: 1, infobits: [IS_MULTI, LOCK_ONLY, EXCL_LOCK], flags: 0x00"
+          },
+          {
+            "start": "0/181D270",
+            "finish": "0/181D2A8",
+            "xid": "769",
+            "resource_manager": "Heap",
+            "record_type": "LOCK",
+            "block": 0,
+            "description": "xmax: 10, off: 1, infobits: [IS_MULTI, EXCL_LOCK], flags: 0x00"
+          }
+        ],
+        "xacts": [
+          {
+            "start": "0/181D2A8",
+            "finish": "0/181D2D0",
+            "xid": "767",
+            "resource_manager": "Transaction",
+            "record_type": "ABORT"
+          },
+          {
+            "start": "0/181D2D0",
+            "finish": "0/181D2F8",
+            "xid": "768",
+            "resource_manager": "Transaction",
+            "record_type": "COMMIT"
+          },
+          {
+            "start": "0/181D2F8",
+            "finish": "0/181D320",
+            "xid": "769",
+            "resource_manager": "Transaction",
+            "record_type": "COMMIT"
+          },
+          {
+            "start": "0/181D360",
+            "finish": "0/181D388",
+            "xid": "770",
+            "resource_manager": "Transaction",
+            "record_type": "COMMIT"
+          }
+        ]
+      }
+    },
+    {
+      "operation": "delete",
+      "outcome": "COMMIT",
+      "control_write_rows": 0,
+      "plans": {
+        "gated": {
+          "Node Type": "Index Scan",
+          "Parallel Aware": false,
+          "Async Capable": false,
+          "Scan Direction": "Forward",
+          "Index Name": "items_pkey",
+          "Relation Name": "items",
+          "Schema": "delete_commit",
+          "Alias": "items",
+          "Disabled": false,
+          "Output": [
+            "id",
+            "value",
+            "(ctid)::text",
+            "(xmin)::text",
+            "(xmax)::text"
+          ],
+          "Index Cond": "(items.id = '1'::smallint)",
+          "Filter": "await_projection(items.id)"
+        },
+        "plain": {
+          "Node Type": "Index Scan",
+          "Parallel Aware": false,
+          "Async Capable": false,
+          "Scan Direction": "Forward",
+          "Index Name": "items_pkey",
+          "Relation Name": "items",
+          "Schema": "delete_commit",
+          "Alias": "items",
+          "Disabled": false,
+          "Output": [
+            "id",
+            "value",
+            "(ctid)::text",
+            "(xmin)::text",
+            "(xmax)::text"
+          ],
+          "Index Cond": "(items.id = '1'::smallint)"
+        }
+      },
+      "original": {
+        "id": 1,
+        "value": "old",
+        "tid": "(0,1)",
+        "xmin": "773",
+        "raw": "0"
+      },
+      "control_before": {
+        "id": 2,
+        "value": "control",
+        "tid": "(1,1)",
+        "xmin": "773",
+        "raw": "0"
+      },
+      "start": "0/1833B88",
+      "writer_xid": "775",
+      "other_locker_xid": "776",
+      "two_lockers": {
+        "lp": 1,
+        "flags": 1,
+        "byte_offset": 3656,
+        "xmin": "773",
+        "raw": "11",
+        "forward": "(0,1)",
+        "mask": 5010,
+        "mask2": 3,
+        "bits": [
+          "HEAP_HASVARWIDTH",
+          "HEAP_XMAX_KEYSHR_LOCK",
+          "HEAP_XMAX_LOCK_ONLY",
+          "HEAP_XMIN_COMMITTED",
+          "HEAP_XMIN_INVALID",
+          "HEAP_XMAX_IS_MULTI"
+        ],
+        "combined": [
+          "HEAP_XMIN_FROZEN"
+        ],
+        "members": [
+          [
+            "775",
+            "keysh"
+          ],
+          [
+            "776",
+            "keysh"
+          ]
+        ]
+      },
+      "lock_only_read": {
+        "id": 1,
+        "value": "old",
+        "tid": "(0,1)",
+        "xmin": "773",
+        "raw": "11"
+      },
+      "delete_wait": {
+        "waiter": 53150,
+        "holder": 53151,
+        "wait_type": "Lock",
+        "event": "transactionid"
+      },
+      "L": "0/1833CD8",
+      "pending_read": {
+        "id": 1,
+        "value": "old",
+        "tid": "(0,1)",
+        "xmin": "773",
+        "raw": "12"
+      },
+      "U": "0/1833CD8",
+      "pending_header": {
+        "lp": 1,
+        "flags": 1,
+        "byte_offset": 3656,
+        "xmin": "773",
+        "raw": "12",
+        "forward": "(0,1)",
+        "mask": 4930,
+        "mask2": 8195,
+        "bits": [
+          "HEAP_HASVARWIDTH",
+          "HEAP_XMAX_EXCL_LOCK",
+          "HEAP_XMIN_COMMITTED",
+          "HEAP_XMIN_INVALID",
+          "HEAP_XMAX_IS_MULTI",
+          "HEAP_KEYS_UPDATED"
+        ],
+        "combined": [
+          "HEAP_XMIN_FROZEN"
+        ],
+        "members": [
+          [
+            "775",
+            "keysh"
+          ],
+          [
+            "775",
+            "upd"
+          ]
+        ]
+      },
+      "projection_wait": {
+        "waiter": 53154,
+        "holder": 53149,
+        "wait_type": "Lock",
+        "event": "advisory"
+      },
+      "pin_count": 1,
+      "fresh_after_finish": null,
+      "header_while_pinned": {
+        "lp": 1,
+        "flags": 1,
+        "byte_offset": 3656,
+        "xmin": "773",
+        "raw": "12",
+        "forward": "(0,1)",
+        "mask": 4930,
+        "mask2": 8195,
+        "bits": [
+          "HEAP_HASVARWIDTH",
+          "HEAP_XMAX_EXCL_LOCK",
+          "HEAP_XMIN_COMMITTED",
+          "HEAP_XMIN_INVALID",
+          "HEAP_XMAX_IS_MULTI",
+          "HEAP_KEYS_UPDATED"
+        ],
+        "combined": [
+          "HEAP_XMIN_FROZEN"
+        ],
+        "members": [
+          [
+            "775",
+            "keysh"
+          ],
+          [
+            "775",
+            "upd"
+          ]
+        ]
+      },
+      "pinned_projection": {
+        "id": 1,
+        "value": "old",
+        "tid": "(0,1)",
+        "xmin": "773",
+        "raw": "12"
+      },
+      "control_after": {
+        "id": 2,
+        "value": "control",
+        "tid": "(1,1)",
+        "xmin": "773",
+        "raw": "0"
+      },
+      "end": "0/1833D68",
+      "wal": {
+        "heap": [
+          {
+            "start": "0/1833B88",
+            "finish": "0/1833BC8",
+            "xid": "775",
+            "resource_manager": "Heap",
+            "record_type": "LOCK",
+            "block": 0,
+            "description": "xmax: 775, off: 1, infobits: [LOCK_ONLY, KEYSHR_LOCK], flags: 0x01"
+          },
+          {
+            "start": "0/1833C00",
+            "finish": "0/1833C38",
+            "xid": "776",
+            "resource_manager": "Heap",
+            "record_type": "LOCK",
+            "block": 0,
+            "description": "xmax: 11, off: 1, infobits: [IS_MULTI, LOCK_ONLY, KEYSHR_LOCK], flags: 0x00"
+          },
+          {
+            "start": "0/1833C98",
+            "finish": "0/1833CD8",
+            "xid": "775",
+            "resource_manager": "Heap",
+            "record_type": "DELETE",
+            "block": 0,
+            "description": "xmax: 12, off: 1, infobits: [IS_MULTI, EXCL_LOCK, KEYS_UPDATED], flags: 0x01"
+          }
+        ],
+        "xacts": [
+          {
+            "start": "0/1833C38",
+            "finish": "0/1833C60",
+            "xid": "776",
+            "resource_manager": "Transaction",
+            "record_type": "COMMIT"
+          },
+          {
+            "start": "0/1833CD8",
+            "finish": "0/1833D00",
+            "xid": "775",
+            "resource_manager": "Transaction",
+            "record_type": "COMMIT"
+          },
+          {
+            "start": "0/1833D40",
+            "finish": "0/1833D68",
+            "xid": "777",
+            "resource_manager": "Transaction",
+            "record_type": "COMMIT"
+          }
+        ]
+      }
+    },
+    {
+      "operation": "delete",
+      "outcome": "ROLLBACK",
+      "control_write_rows": 0,
+      "plans": {
+        "gated": {
+          "Node Type": "Index Scan",
+          "Parallel Aware": false,
+          "Async Capable": false,
+          "Scan Direction": "Forward",
+          "Index Name": "items_pkey",
+          "Relation Name": "items",
+          "Schema": "delete_rollback",
+          "Alias": "items",
+          "Disabled": false,
+          "Output": [
+            "id",
+            "value",
+            "(ctid)::text",
+            "(xmin)::text",
+            "(xmax)::text"
+          ],
+          "Index Cond": "(items.id = '1'::smallint)",
+          "Filter": "await_projection(items.id)"
+        },
+        "plain": {
+          "Node Type": "Index Scan",
+          "Parallel Aware": false,
+          "Async Capable": false,
+          "Scan Direction": "Forward",
+          "Index Name": "items_pkey",
+          "Relation Name": "items",
+          "Schema": "delete_rollback",
+          "Alias": "items",
+          "Disabled": false,
+          "Output": [
+            "id",
+            "value",
+            "(ctid)::text",
+            "(xmin)::text",
+            "(xmax)::text"
+          ],
+          "Index Cond": "(items.id = '1'::smallint)"
+        }
+      },
+      "original": {
+        "id": 1,
+        "value": "old",
+        "tid": "(0,1)",
+        "xmin": "780",
+        "raw": "0"
+      },
+      "control_before": {
+        "id": 2,
+        "value": "control",
+        "tid": "(1,1)",
+        "xmin": "780",
+        "raw": "0"
+      },
+      "start": "0/18546E8",
+      "writer_xid": "782",
+      "other_locker_xid": "783",
+      "two_lockers": {
+        "lp": 1,
+        "flags": 1,
+        "byte_offset": 3656,
+        "xmin": "780",
+        "raw": "13",
+        "forward": "(0,1)",
+        "mask": 5010,
+        "mask2": 3,
+        "bits": [
+          "HEAP_HASVARWIDTH",
+          "HEAP_XMAX_KEYSHR_LOCK",
+          "HEAP_XMAX_LOCK_ONLY",
+          "HEAP_XMIN_COMMITTED",
+          "HEAP_XMIN_INVALID",
+          "HEAP_XMAX_IS_MULTI"
+        ],
+        "combined": [
+          "HEAP_XMIN_FROZEN"
+        ],
+        "members": [
+          [
+            "782",
+            "keysh"
+          ],
+          [
+            "783",
+            "keysh"
+          ]
+        ]
+      },
+      "lock_only_read": {
+        "id": 1,
+        "value": "old",
+        "tid": "(0,1)",
+        "xmin": "780",
+        "raw": "13"
+      },
+      "delete_wait": {
+        "waiter": 53156,
+        "holder": 53157,
+        "wait_type": "Lock",
+        "event": "transactionid"
+      },
+      "L": "0/1854838",
+      "pending_read": {
+        "id": 1,
+        "value": "old",
+        "tid": "(0,1)",
+        "xmin": "780",
+        "raw": "14"
+      },
+      "U": "0/1854838",
+      "pending_header": {
+        "lp": 1,
+        "flags": 1,
+        "byte_offset": 3656,
+        "xmin": "780",
+        "raw": "14",
+        "forward": "(0,1)",
+        "mask": 4930,
+        "mask2": 8195,
+        "bits": [
+          "HEAP_HASVARWIDTH",
+          "HEAP_XMAX_EXCL_LOCK",
+          "HEAP_XMIN_COMMITTED",
+          "HEAP_XMIN_INVALID",
+          "HEAP_XMAX_IS_MULTI",
+          "HEAP_KEYS_UPDATED"
+        ],
+        "combined": [
+          "HEAP_XMIN_FROZEN"
+        ],
+        "members": [
+          [
+            "782",
+            "keysh"
+          ],
+          [
+            "782",
+            "upd"
+          ]
+        ]
+      },
+      "projection_wait": {
+        "waiter": 53160,
+        "holder": 53155,
+        "wait_type": "Lock",
+        "event": "advisory"
+      },
+      "pin_count": 1,
+      "fresh_after_finish": {
+        "id": 1,
+        "value": "old",
+        "tid": "(0,1)",
+        "xmin": "780",
+        "raw": "14"
+      },
+      "header_while_pinned": {
+        "lp": 1,
+        "flags": 1,
+        "byte_offset": 3656,
+        "xmin": "780",
+        "raw": "14",
+        "forward": "(0,1)",
+        "mask": 4930,
+        "mask2": 8195,
+        "bits": [
+          "HEAP_HASVARWIDTH",
+          "HEAP_XMAX_EXCL_LOCK",
+          "HEAP_XMIN_COMMITTED",
+          "HEAP_XMIN_INVALID",
+          "HEAP_XMAX_IS_MULTI",
+          "HEAP_KEYS_UPDATED"
+        ],
+        "combined": [
+          "HEAP_XMIN_FROZEN"
+        ],
+        "members": [
+          [
+            "782",
+            "keysh"
+          ],
+          [
+            "782",
+            "upd"
+          ]
+        ]
+      },
+      "pinned_projection": {
+        "id": 1,
+        "value": "old",
+        "tid": "(0,1)",
+        "xmin": "780",
+        "raw": "14"
+      },
+      "control_after": {
+        "id": 2,
+        "value": "control",
+        "tid": "(1,1)",
+        "xmin": "780",
+        "raw": "0"
+      },
+      "end": "0/18548C8",
+      "wal": {
+        "heap": [
+          {
+            "start": "0/18546E8",
+            "finish": "0/1854728",
+            "xid": "782",
+            "resource_manager": "Heap",
+            "record_type": "LOCK",
+            "block": 0,
+            "description": "xmax: 782, off: 1, infobits: [LOCK_ONLY, KEYSHR_LOCK], flags: 0x01"
+          },
+          {
+            "start": "0/1854760",
+            "finish": "0/1854798",
+            "xid": "783",
+            "resource_manager": "Heap",
+            "record_type": "LOCK",
+            "block": 0,
+            "description": "xmax: 13, off: 1, infobits: [IS_MULTI, LOCK_ONLY, KEYSHR_LOCK], flags: 0x00"
+          },
+          {
+            "start": "0/18547F8",
+            "finish": "0/1854838",
+            "xid": "782",
+            "resource_manager": "Heap",
+            "record_type": "DELETE",
+            "block": 0,
+            "description": "xmax: 14, off: 1, infobits: [IS_MULTI, EXCL_LOCK, KEYS_UPDATED], flags: 0x01"
+          }
+        ],
+        "xacts": [
+          {
+            "start": "0/1854798",
+            "finish": "0/18547C0",
+            "xid": "783",
+            "resource_manager": "Transaction",
+            "record_type": "COMMIT"
+          },
+          {
+            "start": "0/1854838",
+            "finish": "0/1854860",
+            "xid": "782",
+            "resource_manager": "Transaction",
+            "record_type": "ABORT"
+          },
+          {
+            "start": "0/18548A0",
+            "finish": "0/18548C8",
+            "xid": "784",
+            "resource_manager": "Transaction",
+            "record_type": "COMMIT"
+          }
+        ]
+      }
+    },
+    {
+      "operation": "single_delete",
+      "outcome": "COMMIT",
+      "control_write_rows": 0,
+      "plans": {
+        "gated": {
+          "Node Type": "Index Scan",
+          "Parallel Aware": false,
+          "Async Capable": false,
+          "Scan Direction": "Forward",
+          "Index Name": "items_pkey",
+          "Relation Name": "items",
+          "Schema": "single_delete_commit",
+          "Alias": "items",
+          "Disabled": false,
+          "Output": [
+            "id",
+            "value",
+            "(ctid)::text",
+            "(xmin)::text",
+            "(xmax)::text"
+          ],
+          "Index Cond": "(items.id = '1'::smallint)",
+          "Filter": "await_projection(items.id)"
+        },
+        "plain": {
+          "Node Type": "Index Scan",
+          "Parallel Aware": false,
+          "Async Capable": false,
+          "Scan Direction": "Forward",
+          "Index Name": "items_pkey",
+          "Relation Name": "items",
+          "Schema": "single_delete_commit",
+          "Alias": "items",
+          "Disabled": false,
+          "Output": [
+            "id",
+            "value",
+            "(ctid)::text",
+            "(xmin)::text",
+            "(xmax)::text"
+          ],
+          "Index Cond": "(items.id = '1'::smallint)"
+        }
+      },
+      "original": {
+        "id": 1,
+        "value": "old",
+        "tid": "(0,1)",
+        "xmin": "787",
+        "raw": "0"
+      },
+      "control_before": {
+        "id": 2,
+        "value": "control",
+        "tid": "(1,1)",
+        "xmin": "787",
+        "raw": "0"
+      },
+      "start": "0/1867288",
+      "writer_xid": "789",
+      "L": "0/18672C8",
+      "pending_read": {
+        "id": 1,
+        "value": "old",
+        "tid": "(0,1)",
+        "xmin": "787",
+        "raw": "789"
+      },
+      "U": "0/18672C8",
+      "pending_header": {
+        "lp": 1,
+        "flags": 1,
+        "byte_offset": 3656,
+        "xmin": "787",
+        "raw": "789",
+        "forward": "(0,1)",
+        "mask": 770,
+        "mask2": 8195,
+        "bits": [
+          "HEAP_HASVARWIDTH",
+          "HEAP_XMIN_COMMITTED",
+          "HEAP_XMIN_INVALID",
+          "HEAP_KEYS_UPDATED"
+        ],
+        "combined": [
+          "HEAP_XMIN_FROZEN"
+        ]
+      },
+      "projection_wait": {
+        "waiter": 53166,
+        "holder": 53161,
+        "wait_type": "Lock",
+        "event": "advisory"
+      },
+      "pin_count": 1,
+      "fresh_after_finish": null,
+      "header_while_pinned": {
+        "lp": 1,
+        "flags": 1,
+        "byte_offset": 3656,
+        "xmin": "787",
+        "raw": "789",
+        "forward": "(0,1)",
+        "mask": 1794,
+        "mask2": 8195,
+        "bits": [
+          "HEAP_HASVARWIDTH",
+          "HEAP_XMIN_COMMITTED",
+          "HEAP_XMIN_INVALID",
+          "HEAP_XMAX_COMMITTED",
+          "HEAP_KEYS_UPDATED"
+        ],
+        "combined": [
+          "HEAP_XMIN_FROZEN"
+        ]
+      },
+      "pinned_projection": {
+        "id": 1,
+        "value": "old",
+        "tid": "(0,1)",
+        "xmin": "787",
+        "raw": "789"
+      },
+      "control_after": {
+        "id": 2,
+        "value": "control",
+        "tid": "(1,1)",
+        "xmin": "787",
+        "raw": "0"
+      },
+      "end": "0/1867358",
+      "wal": {
+        "heap": [
+          {
+            "start": "0/1867288",
+            "finish": "0/18672C8",
+            "xid": "789",
+            "resource_manager": "Heap",
+            "record_type": "DELETE",
+            "block": 0,
+            "description": "xmax: 789, off: 1, infobits: [KEYS_UPDATED], flags: 0x01"
+          }
+        ],
+        "xacts": [
+          {
+            "start": "0/18672C8",
+            "finish": "0/18672F0",
+            "xid": "789",
+            "resource_manager": "Transaction",
+            "record_type": "COMMIT"
+          },
+          {
+            "start": "0/1867330",
+            "finish": "0/1867358",
+            "xid": "790",
+            "resource_manager": "Transaction",
+            "record_type": "COMMIT"
+          }
+        ]
+      }
+    },
+    {
+      "operation": "single_delete",
+      "outcome": "ROLLBACK",
+      "control_write_rows": 0,
+      "plans": {
+        "gated": {
+          "Node Type": "Index Scan",
+          "Parallel Aware": false,
+          "Async Capable": false,
+          "Scan Direction": "Forward",
+          "Index Name": "items_pkey",
+          "Relation Name": "items",
+          "Schema": "single_delete_rollback",
+          "Alias": "items",
+          "Disabled": false,
+          "Output": [
+            "id",
+            "value",
+            "(ctid)::text",
+            "(xmin)::text",
+            "(xmax)::text"
+          ],
+          "Index Cond": "(items.id = '1'::smallint)",
+          "Filter": "await_projection(items.id)"
+        },
+        "plain": {
+          "Node Type": "Index Scan",
+          "Parallel Aware": false,
+          "Async Capable": false,
+          "Scan Direction": "Forward",
+          "Index Name": "items_pkey",
+          "Relation Name": "items",
+          "Schema": "single_delete_rollback",
+          "Alias": "items",
+          "Disabled": false,
+          "Output": [
+            "id",
+            "value",
+            "(ctid)::text",
+            "(xmin)::text",
+            "(xmax)::text"
+          ],
+          "Index Cond": "(items.id = '1'::smallint)"
+        }
+      },
+      "original": {
+        "id": 1,
+        "value": "old",
+        "tid": "(0,1)",
+        "xmin": "793",
+        "raw": "0"
+      },
+      "control_before": {
+        "id": 2,
+        "value": "control",
+        "tid": "(1,1)",
+        "xmin": "793",
+        "raw": "0"
+      },
+      "start": "0/1877A38",
+      "writer_xid": "795",
+      "L": "0/1877A78",
+      "pending_read": {
+        "id": 1,
+        "value": "old",
+        "tid": "(0,1)",
+        "xmin": "793",
+        "raw": "795"
+      },
+      "U": "0/1877A78",
+      "pending_header": {
+        "lp": 1,
+        "flags": 1,
+        "byte_offset": 3656,
+        "xmin": "793",
+        "raw": "795",
+        "forward": "(0,1)",
+        "mask": 770,
+        "mask2": 8195,
+        "bits": [
+          "HEAP_HASVARWIDTH",
+          "HEAP_XMIN_COMMITTED",
+          "HEAP_XMIN_INVALID",
+          "HEAP_KEYS_UPDATED"
+        ],
+        "combined": [
+          "HEAP_XMIN_FROZEN"
+        ]
+      },
+      "projection_wait": {
+        "waiter": 53172,
+        "holder": 53167,
+        "wait_type": "Lock",
+        "event": "advisory"
+      },
+      "pin_count": 1,
+      "fresh_after_finish": {
+        "id": 1,
+        "value": "old",
+        "tid": "(0,1)",
+        "xmin": "793",
+        "raw": "795"
+      },
+      "header_while_pinned": {
+        "lp": 1,
+        "flags": 1,
+        "byte_offset": 3656,
+        "xmin": "793",
+        "raw": "795",
+        "forward": "(0,1)",
+        "mask": 2818,
+        "mask2": 8195,
+        "bits": [
+          "HEAP_HASVARWIDTH",
+          "HEAP_XMIN_COMMITTED",
+          "HEAP_XMIN_INVALID",
+          "HEAP_XMAX_INVALID",
+          "HEAP_KEYS_UPDATED"
+        ],
+        "combined": [
+          "HEAP_XMIN_FROZEN"
+        ]
+      },
+      "pinned_projection": {
+        "id": 1,
+        "value": "old",
+        "tid": "(0,1)",
+        "xmin": "793",
+        "raw": "795"
+      },
+      "control_after": {
+        "id": 2,
+        "value": "control",
+        "tid": "(1,1)",
+        "xmin": "793",
+        "raw": "0"
+      },
+      "end": "0/1877B08",
+      "wal": {
+        "heap": [
+          {
+            "start": "0/1877A38",
+            "finish": "0/1877A78",
+            "xid": "795",
+            "resource_manager": "Heap",
+            "record_type": "DELETE",
+            "block": 0,
+            "description": "xmax: 795, off: 1, infobits: [KEYS_UPDATED], flags: 0x01"
+          }
+        ],
+        "xacts": [
+          {
+            "start": "0/1877A78",
+            "finish": "0/1877AA0",
+            "xid": "795",
+            "resource_manager": "Transaction",
+            "record_type": "ABORT"
+          },
+          {
+            "start": "0/1877AE0",
+            "finish": "0/1877B08",
+            "xid": "796",
+            "resource_manager": "Transaction",
+            "record_type": "COMMIT"
+          }
+        ]
+      }
+    }
+  ],
+  "sha256": {
+    "postgresql-18.7/src/backend/access/heap/heapam.c": "462982e8ba226caad9738dfa2ec4ee91bac618e86fcfd61c50ab32ac458a9890",
+    "postgresql-18.7/src/backend/access/heap/heapam_handler.c": "fd60a1f8d5530ce5c33fda6b74123c3c22e8c3b9ca6455a0e5d47aa392797a1e",
+    "postgresql-18.7/src/backend/access/heap/heapam_visibility.c": "c46ee41c1e797ce737f78f833cb7d709addd7fc411a5d9d053027c9e655d2415",
+    "postgresql-18.7/src/backend/access/heap/pruneheap.c": "385a2ea1698c5fd1dc9665fa908628357fb30cc392f5368d2a9aee7c5c7a9a5f",
+    "postgresql-18.7/src/backend/access/transam/xlog.c": "7e928489c0ef7287f587310726a845cd2f3aa2e303b0fa5ccfce9d1cf63b3719",
+    "postgresql-18.7/src/backend/access/transam/multixact.c": "446dde10f1becc1c9121d9ede4663f8a359ad849aa0231cfba53aba1f0acab27",
+    "postgresql-18.7/src/backend/executor/execTuples.c": "13acd7d19e97fcd52782122dfc6ebc97e387abb315ed4f8995b20e3aba7503c6",
+    "postgresql-18.7/src/backend/access/common/heaptuple.c": "fb2b142a38c94303e94620bd1bace73eb1b9cb2ca4fd2e60f965e9b8c49c5d77",
+    "postgresql-18.7/src/backend/storage/buffer/README": "f4914ec506369bed03d058591714436ac02adbf26ae8c89894d4e4d505d5e1cf",
+    "postgresql-18.7/src/include/access/htup_details.h": "3a94e5803efc4c3715426d5deecec81fe2a5da99b7a98c3f574ff77d5562e4a8",
+    "postgresql-18.7/src/include/executor/execScan.h": "a4e59de4eb784050fccbad411a65b20c06fffacd6d3e7c3c76dbe1627d2f0577",
+    "postgresql-18.7/src/include/access/multixact.h": "779ac93c9efae1a367166e5c7bdc9a6099a552045b5a306b986b66a32cb3eb40",
+    "postgresql-18.7/src/backend/access/transam/xlogfuncs.c": "6373dff222519c8544541eb120eb6e1f3c921d0b7bb2293689c4e5f98b9d41d0",
+    "postgresql-18.7/src/backend/utils/time/snapmgr.c": "eb9a45492a7e6dcca2d371f06ee70848876b10a674bd83bafadaefa849ddde48",
+    "pg18/bin/postgres": "dfd5d104cb97ff9021950e667ce64ba72a5a696f74abe2d8290564b31a773e72",
+    "observe.py": "c4a0f2da4d15c5ee660478e6cbfeb0a40f2817b278ba3392159dd31d70f098f9"
+  },
+  "version": "PostgreSQL 18.7 on aarch64-apple-darwin27.2.0, compiled by Apple clang version 21.0.0 (clang-2100.4.1.1), 64-bit",
+  "verified": true
+}
